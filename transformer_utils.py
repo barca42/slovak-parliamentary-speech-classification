@@ -29,7 +29,7 @@ REFIT_EPOCHS = 4
 # Process eight speeches together during training.
 TRAIN_BATCH = 8
 # Process four speeches together during evaluation to reduce memory use.
-EVAL_BATCH = 4
+EVAL_BATCH = 16
 # Combine gradients from eight batches before each model update: 8 × 8 = 64 speeches.
 GRAD_ACCUM = 8
 # Control the size of model weight updates.
