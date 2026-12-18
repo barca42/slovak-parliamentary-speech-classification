@@ -1,0 +1,28 @@
+{
+  "signature": "060e1204fa3de014f9929381c47c075edd3e293036a8a1de2b9915db55806df7",
+  "term8_full_signature": "a6d3a229b3df29e074bb616bf3023782f5f92397496bbc513ef290a93a56a8f9",
+  "partition_counts": {
+    "train": 64859,
+    "test": 21621,
+    "validation": 21620,
+    "term8": 10478
+  },
+  "chronological_cohort_counts": {
+    "full": 30710,
+    "restricted": 10478,
+    "seen": 10478,
+    "unseen": 20232
+  },
+  "token_audit_executed": true,
+  "tokenizer_revisions": {
+    "gerulata/slovakbert": "629d4e16f546fad0054b5143fe13ccbea03259e2",
+    "FacebookAI/xlm-roberta-base": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  "versions": {
+    "pandas": "2.3.3",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.1",
+    "seaborn": "0.13.2"
+  }
+}
