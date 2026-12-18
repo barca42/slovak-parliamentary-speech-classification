@@ -1,0 +1,16 @@
+{
+  "model": "Majority",
+  "evaluation": "test",
+  "fit_scope": "train",
+  "n": 21621,
+  "government_support": 10142,
+  "opposition_support": 11479,
+  "accuracy": 0.5309190139216502,
+  "balanced_accuracy": 0.5,
+  "macro_precision": 0.2654595069608251,
+  "macro_recall": 0.5,
+  "macro_f1": 0.346797583081571,
+  "weighted_precision": 0.28187499934353744,
+  "weighted_recall": 0.5309190139216502,
+  "weighted_f1": 0.3682428616801585
+}

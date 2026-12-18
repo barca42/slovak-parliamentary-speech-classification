@@ -1,0 +1,16 @@
+{
+  "model": "Majority",
+  "evaluation": "term8_unseen",
+  "fit_scope": "terms1_7",
+  "n": 20232,
+  "government_support": 12606,
+  "opposition_support": 7626,
+  "accuracy": 0.3769276393831554,
+  "balanced_accuracy": 0.5,
+  "macro_precision": 0.1884638196915777,
+  "macro_recall": 0.5,
+  "macro_f1": 0.27374542321774714,
+  "weighted_precision": 0.14207444533095803,
+  "weighted_recall": 0.3769276393831554,
+  "weighted_f1": 0.20636443233081647
+}

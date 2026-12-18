@@ -1,0 +1,16 @@
+{
+  "model": "SlovakBERT",
+  "evaluation": "term8_restricted",
+  "fit_scope": "terms1_7",
+  "n": 10478,
+  "government_support": 3516,
+  "opposition_support": 6962,
+  "accuracy": 0.566234014124833,
+  "balanced_accuracy": 0.5596964048945698,
+  "macro_precision": 0.5535740846485291,
+  "macro_recall": 0.5596964048945698,
+  "macro_f1": 0.5474079661218219,
+  "weighted_precision": 0.6062626317201998,
+  "weighted_recall": 0.566234014124833,
+  "weighted_f1": 0.5777657393639258
+}

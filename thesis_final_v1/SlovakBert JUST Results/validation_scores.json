@@ -1,0 +1,16 @@
+{
+  "model": "SlovakBERT",
+  "evaluation": "validation",
+  "fit_scope": "train",
+  "n": 21620,
+  "government_support": 10142,
+  "opposition_support": 11478,
+  "accuracy": 0.823404255319149,
+  "balanced_accuracy": 0.8241102670704674,
+  "macro_precision": 0.822968243928789,
+  "macro_recall": 0.8241102670704674,
+  "macro_f1": 0.8231282847624768,
+  "weighted_precision": 0.8245341342984687,
+  "weighted_recall": 0.823404255319149,
+  "weighted_f1": 0.823560013876896
+}
