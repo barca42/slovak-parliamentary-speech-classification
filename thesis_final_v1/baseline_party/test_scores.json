@@ -1,0 +1,16 @@
+{
+  "model": "Party-majority (metadata only)",
+  "evaluation": "test",
+  "fit_scope": "train",
+  "n": 21621,
+  "government_support": 10142,
+  "opposition_support": 11479,
+  "accuracy": 0.7339161000878776,
+  "balanced_accuracy": 0.7312610662884453,
+  "macro_precision": 0.7334356426794649,
+  "macro_recall": 0.7312610662884453,
+  "macro_f1": 0.7318320840541495,
+  "weighted_precision": 0.7336951867421104,
+  "weighted_recall": 0.7339161000878776,
+  "weighted_f1": 0.7332939567913449
+}

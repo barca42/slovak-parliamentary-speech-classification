@@ -1,0 +1,16 @@
+{
+  "model": "Party-majority (metadata only)",
+  "evaluation": "term8_restricted",
+  "fit_scope": "terms1_7",
+  "n": 10478,
+  "government_support": 3516,
+  "opposition_support": 6962,
+  "accuracy": 0.12330597442259973,
+  "balanced_accuracy": 0.09321175998815609,
+  "macro_precision": 0.13459804148652565,
+  "macro_recall": 0.09321175998815609,
+  "macro_f1": 0.11002465795588286,
+  "weighted_precision": 0.1785173000669869,
+  "weighted_recall": 0.12330597442259973,
+  "weighted_f1": 0.14578045213112217
+}

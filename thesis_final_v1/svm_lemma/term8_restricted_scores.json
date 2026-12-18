@@ -1,0 +1,16 @@
+{
+  "model": "TF-IDF + SVM (lemmas)",
+  "evaluation": "term8_restricted",
+  "fit_scope": "terms1_7",
+  "n": 10478,
+  "government_support": 3516,
+  "opposition_support": 6962,
+  "accuracy": 0.5515365527772476,
+  "balanced_accuracy": 0.5377261300497189,
+  "macro_precision": 0.5340486496293942,
+  "macro_recall": 0.5377261300497189,
+  "macro_f1": 0.5289790213175305,
+  "weighted_precision": 0.5869112059868525,
+  "weighted_recall": 0.5515365527772476,
+  "weighted_f1": 0.5628792626651907
+}

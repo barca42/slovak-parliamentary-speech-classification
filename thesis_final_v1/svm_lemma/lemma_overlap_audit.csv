@@ -1,0 +1,6 @@
+fit,evaluation,n,matching_lemma_speeches,matching_distinct_lemma_strings
+train,validation,21620,59,57
+train,test,21621,69,53
+historical,term8_full,30710,0,0
+historical,term8_restricted,10478,0,0
+historical,term8_unseen,20232,0,0
