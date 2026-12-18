@@ -1,0 +1,24 @@
+cabinet_phase,party_exposure,party_id,label,speeches
+Before 21 March 2020,seen,SAS,Opposition,23
+Before 21 March 2020,seen,SMER-SD,Government,6
+Before 21 March 2020,unseen,K-LSNS,Opposition,4
+Before 21 March 2020,unseen,OĽANO,Opposition,5
+Before 21 March 2020,unseen,SME RODINA,Opposition,2
+21 March 2020–12 September 2022,seen,SAS,Government,3510
+21 March 2020–12 September 2022,seen,SMER-SD,Opposition,4263
+21 March 2020–12 September 2022,unseen,K-LSNS,Opposition,4845
+21 March 2020–12 September 2022,unseen,OĽANO,Government,5622
+21 March 2020–12 September 2022,unseen,SME RODINA,Government,1605
+21 March 2020–12 September 2022,unseen,ZA ĽUDÍ,Government,1295
+13 September 2022–14 May 2023,seen,SAS,Opposition,988
+13 September 2022–14 May 2023,seen,SMER-SD,Opposition,1172
+13 September 2022–14 May 2023,unseen,K-LSNS,Opposition,1185
+13 September 2022–14 May 2023,unseen,OĽANO,Government,2620
+13 September 2022–14 May 2023,unseen,SME RODINA,Government,980
+13 September 2022–14 May 2023,unseen,ZA ĽUDÍ,Government,484
+15 May–24 October 2023,seen,SAS,Opposition,275
+15 May–24 October 2023,seen,SMER-SD,Opposition,241
+15 May–24 October 2023,unseen,K-LSNS,Opposition,254
+15 May–24 October 2023,unseen,OĽANO,Opposition,892
+15 May–24 October 2023,unseen,SME RODINA,Opposition,319
+15 May–24 October 2023,unseen,ZA ĽUDÍ,Opposition,120
