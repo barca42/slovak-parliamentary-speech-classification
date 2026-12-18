@@ -1,0 +1,16 @@
+{
+  "model": "XLM-R_base",
+  "evaluation": "term8_unseen",
+  "fit_scope": "terms1_7",
+  "n": 20232,
+  "government_support": 12606,
+  "opposition_support": 7626,
+  "accuracy": 0.5732008699090549,
+  "balanced_accuracy": 0.5834001155644666,
+  "macro_precision": 0.578484363203992,
+  "macro_recall": 0.5834001155644666,
+  "macro_f1": 0.5686990959035871,
+  "weighted_precision": 0.6095857776351812,
+  "weighted_recall": 0.5732008699090549,
+  "weighted_f1": 0.5795451697048595
+}

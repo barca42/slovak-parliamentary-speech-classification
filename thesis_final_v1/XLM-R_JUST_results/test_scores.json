@@ -1,0 +1,16 @@
+{
+  "model": "XLM-R_base",
+  "evaluation": "test",
+  "fit_scope": "train",
+  "n": 21621,
+  "government_support": 10142,
+  "opposition_support": 11479,
+  "accuracy": 0.8117570880162804,
+  "balanced_accuracy": 0.8127169418578857,
+  "macro_precision": 0.8115392743446472,
+  "macro_recall": 0.8127169418578857,
+  "macro_f1": 0.8115296980764597,
+  "weighted_precision": 0.8133042251263061,
+  "weighted_recall": 0.8117570880162804,
+  "weighted_f1": 0.8119345187815734
+}
