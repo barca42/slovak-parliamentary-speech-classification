@@ -1,0 +1,2401 @@
+party_id,term,label,feature,with_feature,speeches,percent
+ANO,3,Government,hlasovať,207,921,22.47557003257329
+ANO,3,Government,výboru,218,921,23.669923995656895
+ANO,3,Government,republiky,360,921,39.08794788273616
+ANO,3,Government,výbor,171,921,18.566775244299674
+ANO,3,Government,gestorský,123,921,13.355048859934854
+ANO,3,Government,návrh,473,921,51.357220412595005
+ANO,3,Government,slovenskej,388,921,42.128121606948966
+ANO,3,Government,poslankyne,181,921,19.65255157437568
+ANO,3,Government,rady,299,921,32.46471226927253
+ANO,3,Government,návrhu,314,921,34.093376764386534
+ANO,3,Government,to,507,921,55.04885993485342
+ANO,3,Government,ale,364,921,39.52225841476656
+ANO,3,Government,by,374,921,40.60803474484256
+ANO,3,Government,keď,261,921,28.338762214983714
+ANO,3,Government,si,370,921,40.17372421281216
+ANO,3,Government,tak,358,921,38.870792616720955
+ANO,3,Government,čo,292,921,31.704668838219327
+ANO,3,Government,ja,295,921,32.03040173724213
+ANO,3,Government,tu,197,921,21.389793702497286
+ANO,3,Government,je,562,921,61.020629750271446
+ANO,3,Government,rady slovenskej,210,921,22.80130293159609
+ANO,3,Government,slovenskej republiky,353,921,38.327904451682954
+ANO,3,Government,gestorský výbor,122,921,13.246471226927254
+ANO,3,Government,národnej rady,265,921,28.773072747014115
+ANO,3,Government,páni poslanci,150,921,16.286644951140065
+ANO,3,Government,návrh zákona,212,921,23.01845819761129
+ANO,3,Government,národná rada,187,921,20.30401737242128
+ANO,3,Government,výbor národnej,119,921,12.920738327904452
+ANO,3,Government,znení neskorších,105,921,11.400651465798045
+ANO,3,Government,neskorších predpisov,103,921,11.183496199782844
+ANO,3,Government,je to,228,921,24.7557003257329
+ANO,3,Government,nie je,228,921,24.7557003257329
+ANO,3,Government,by som,231,921,25.0814332247557
+ANO,3,Government,to je,183,921,19.86970684039088
+ANO,3,Government,na to,157,921,17.046688382193267
+ANO,3,Government,pán minister,100,921,10.857763300760043
+ANO,3,Government,to že,122,921,13.246471226927254
+ANO,3,Government,že sa,124,921,13.463626492942455
+ANO,3,Government,to čo,85,921,9.229098805646037
+ANO,3,Government,že to,101,921,10.966340933767643
+DÚ,1,Government,hlasovať,1,21,4.761904761904762
+DÚ,1,Government,výboru,2,21,9.523809523809524
+DÚ,1,Government,republiky,1,21,4.761904761904762
+DÚ,1,Government,výbor,3,21,14.285714285714286
+DÚ,1,Government,gestorský,0,21,0.0
+DÚ,1,Government,návrh,7,21,33.333333333333336
+DÚ,1,Government,slovenskej,2,21,9.523809523809524
+DÚ,1,Government,poslankyne,2,21,9.523809523809524
+DÚ,1,Government,rady,5,21,23.80952380952381
+DÚ,1,Government,návrhu,3,21,14.285714285714286
+DÚ,1,Government,to,11,21,52.38095238095238
+DÚ,1,Government,ale,3,21,14.285714285714286
+DÚ,1,Government,by,10,21,47.61904761904762
+DÚ,1,Government,keď,4,21,19.047619047619047
+DÚ,1,Government,si,7,21,33.333333333333336
+DÚ,1,Government,tak,6,21,28.571428571428573
+DÚ,1,Government,čo,3,21,14.285714285714286
+DÚ,1,Government,ja,0,21,0.0
+DÚ,1,Government,tu,4,21,19.047619047619047
+DÚ,1,Government,je,10,21,47.61904761904762
+DÚ,1,Government,rady slovenskej,1,21,4.761904761904762
+DÚ,1,Government,slovenskej republiky,1,21,4.761904761904762
+DÚ,1,Government,gestorský výbor,0,21,0.0
+DÚ,1,Government,národnej rady,5,21,23.80952380952381
+DÚ,1,Government,páni poslanci,1,21,4.761904761904762
+DÚ,1,Government,návrh zákona,0,21,0.0
+DÚ,1,Government,národná rada,1,21,4.761904761904762
+DÚ,1,Government,výbor národnej,2,21,9.523809523809524
+DÚ,1,Government,znení neskorších,0,21,0.0
+DÚ,1,Government,neskorších predpisov,0,21,0.0
+DÚ,1,Government,je to,1,21,4.761904761904762
+DÚ,1,Government,nie je,4,21,19.047619047619047
+DÚ,1,Government,by som,4,21,19.047619047619047
+DÚ,1,Government,to je,0,21,0.0
+DÚ,1,Government,na to,4,21,19.047619047619047
+DÚ,1,Government,pán minister,0,21,0.0
+DÚ,1,Government,to že,3,21,14.285714285714286
+DÚ,1,Government,že sa,2,21,9.523809523809524
+DÚ,1,Government,to čo,2,21,9.523809523809524
+DÚ,1,Government,že to,1,21,4.761904761904762
+DÚ,1,Opposition,hlasovať,206,1720,11.976744186046512
+DÚ,1,Opposition,výboru,182,1720,10.581395348837209
+DÚ,1,Opposition,republiky,347,1720,20.174418604651162
+DÚ,1,Opposition,výbor,100,1720,5.813953488372093
+DÚ,1,Opposition,gestorský,10,1720,0.5813953488372093
+DÚ,1,Opposition,návrh,603,1720,35.05813953488372
+DÚ,1,Opposition,slovenskej,425,1720,24.709302325581394
+DÚ,1,Opposition,poslankyne,64,1720,3.7209302325581395
+DÚ,1,Opposition,rady,367,1720,21.337209302325583
+DÚ,1,Opposition,návrhu,339,1720,19.709302325581394
+DÚ,1,Opposition,to,1317,1720,76.56976744186046
+DÚ,1,Opposition,ale,902,1720,52.44186046511628
+DÚ,1,Opposition,by,1021,1720,59.36046511627907
+DÚ,1,Opposition,keď,625,1720,36.33720930232558
+DÚ,1,Opposition,si,912,1720,53.02325581395349
+DÚ,1,Opposition,tak,710,1720,41.27906976744186
+DÚ,1,Opposition,čo,721,1720,41.91860465116279
+DÚ,1,Opposition,ja,427,1720,24.825581395348838
+DÚ,1,Opposition,tu,553,1720,32.151162790697676
+DÚ,1,Opposition,je,1262,1720,73.37209302325581
+DÚ,1,Opposition,rady slovenskej,121,1720,7.034883720930233
+DÚ,1,Opposition,slovenskej republiky,333,1720,19.36046511627907
+DÚ,1,Opposition,gestorský výbor,10,1720,0.5813953488372093
+DÚ,1,Opposition,národnej rady,319,1720,18.546511627906977
+DÚ,1,Opposition,páni poslanci,43,1720,2.5
+DÚ,1,Opposition,návrh zákona,102,1720,5.930232558139535
+DÚ,1,Opposition,národná rada,179,1720,10.406976744186046
+DÚ,1,Opposition,výbor národnej,13,1720,0.7558139534883721
+DÚ,1,Opposition,znení neskorších,36,1720,2.0930232558139537
+DÚ,1,Opposition,neskorších predpisov,35,1720,2.0348837209302326
+DÚ,1,Opposition,je to,546,1720,31.74418604651163
+DÚ,1,Opposition,nie je,543,1720,31.569767441860463
+DÚ,1,Opposition,by som,626,1720,36.395348837209305
+DÚ,1,Opposition,to je,442,1720,25.697674418604652
+DÚ,1,Opposition,na to,460,1720,26.74418604651163
+DÚ,1,Opposition,pán minister,246,1720,14.30232558139535
+DÚ,1,Opposition,to že,324,1720,18.837209302325583
+DÚ,1,Opposition,že sa,322,1720,18.72093023255814
+DÚ,1,Opposition,to čo,284,1720,16.511627906976745
+DÚ,1,Opposition,že to,211,1720,12.267441860465116
+HZDS,1,Government,hlasovať,7,166,4.216867469879518
+HZDS,1,Government,výboru,32,166,19.27710843373494
+HZDS,1,Government,republiky,106,166,63.855421686746986
+HZDS,1,Government,výbor,24,166,14.457831325301205
+HZDS,1,Government,gestorský,9,166,5.421686746987952
+HZDS,1,Government,návrh,86,166,51.80722891566265
+HZDS,1,Government,slovenskej,109,166,65.66265060240964
+HZDS,1,Government,poslankyne,64,166,38.55421686746988
+HZDS,1,Government,rady,101,166,60.8433734939759
+HZDS,1,Government,návrhu,61,166,36.74698795180723
+HZDS,1,Government,to,102,166,61.44578313253012
+HZDS,1,Government,ale,55,166,33.13253012048193
+HZDS,1,Government,by,52,166,31.325301204819276
+HZDS,1,Government,keď,43,166,25.903614457831324
+HZDS,1,Government,si,58,166,34.93975903614458
+HZDS,1,Government,tak,62,166,37.34939759036145
+HZDS,1,Government,čo,48,166,28.91566265060241
+HZDS,1,Government,ja,12,166,7.228915662650603
+HZDS,1,Government,tu,29,166,17.46987951807229
+HZDS,1,Government,je,113,166,68.07228915662651
+HZDS,1,Government,rady slovenskej,68,166,40.963855421686745
+HZDS,1,Government,slovenskej republiky,105,166,63.25301204819277
+HZDS,1,Government,gestorský výbor,9,166,5.421686746987952
+HZDS,1,Government,národnej rady,93,166,56.024096385542165
+HZDS,1,Government,páni poslanci,66,166,39.75903614457831
+HZDS,1,Government,návrh zákona,51,166,30.72289156626506
+HZDS,1,Government,národná rada,52,166,31.325301204819276
+HZDS,1,Government,výbor národnej,15,166,9.036144578313253
+HZDS,1,Government,znení neskorších,22,166,13.25301204819277
+HZDS,1,Government,neskorších predpisov,22,166,13.25301204819277
+HZDS,1,Government,je to,33,166,19.879518072289155
+HZDS,1,Government,nie je,28,166,16.867469879518072
+HZDS,1,Government,by som,30,166,18.072289156626507
+HZDS,1,Government,to je,19,166,11.44578313253012
+HZDS,1,Government,na to,43,166,25.903614457831324
+HZDS,1,Government,pán minister,9,166,5.421686746987952
+HZDS,1,Government,to že,37,166,22.289156626506024
+HZDS,1,Government,že sa,26,166,15.662650602409638
+HZDS,1,Government,to čo,11,166,6.626506024096385
+HZDS,1,Government,že to,14,166,8.433734939759036
+HZDS,2,Government,hlasovať,1,22,4.545454545454546
+HZDS,2,Government,výboru,5,22,22.727272727272727
+HZDS,2,Government,republiky,2,22,9.090909090909092
+HZDS,2,Government,výbor,2,22,9.090909090909092
+HZDS,2,Government,gestorský,0,22,0.0
+HZDS,2,Government,návrh,3,22,13.636363636363637
+HZDS,2,Government,slovenskej,2,22,9.090909090909092
+HZDS,2,Government,poslankyne,0,22,0.0
+HZDS,2,Government,rady,8,22,36.36363636363637
+HZDS,2,Government,návrhu,1,22,4.545454545454546
+HZDS,2,Government,to,19,22,86.36363636363636
+HZDS,2,Government,ale,15,22,68.18181818181819
+HZDS,2,Government,by,8,22,36.36363636363637
+HZDS,2,Government,keď,11,22,50.0
+HZDS,2,Government,si,11,22,50.0
+HZDS,2,Government,tak,10,22,45.45454545454545
+HZDS,2,Government,čo,12,22,54.54545454545455
+HZDS,2,Government,ja,4,22,18.181818181818183
+HZDS,2,Government,tu,10,22,45.45454545454545
+HZDS,2,Government,je,15,22,68.18181818181819
+HZDS,2,Government,rady slovenskej,1,22,4.545454545454546
+HZDS,2,Government,slovenskej republiky,2,22,9.090909090909092
+HZDS,2,Government,gestorský výbor,0,22,0.0
+HZDS,2,Government,národnej rady,8,22,36.36363636363637
+HZDS,2,Government,páni poslanci,1,22,4.545454545454546
+HZDS,2,Government,návrh zákona,0,22,0.0
+HZDS,2,Government,národná rada,1,22,4.545454545454546
+HZDS,2,Government,výbor národnej,0,22,0.0
+HZDS,2,Government,znení neskorších,0,22,0.0
+HZDS,2,Government,neskorších predpisov,0,22,0.0
+HZDS,2,Government,je to,5,22,22.727272727272727
+HZDS,2,Government,nie je,6,22,27.272727272727273
+HZDS,2,Government,by som,4,22,18.181818181818183
+HZDS,2,Government,to je,4,22,18.181818181818183
+HZDS,2,Government,na to,4,22,18.181818181818183
+HZDS,2,Government,pán minister,0,22,0.0
+HZDS,2,Government,to že,4,22,18.181818181818183
+HZDS,2,Government,že sa,3,22,13.636363636363637
+HZDS,2,Government,to čo,2,22,9.090909090909092
+HZDS,2,Government,že to,3,22,13.636363636363637
+HZDS,2,Opposition,hlasovať,655,6896,9.498259860788863
+HZDS,2,Opposition,výboru,764,6896,11.078886310904872
+HZDS,2,Opposition,republiky,1997,6896,28.958816705336428
+HZDS,2,Opposition,výbor,497,6896,7.2070765661252905
+HZDS,2,Opposition,gestorský,145,6896,2.1026682134570764
+HZDS,2,Opposition,návrh,2130,6896,30.887470997679813
+HZDS,2,Opposition,slovenskej,2324,6896,33.70069605568445
+HZDS,2,Opposition,poslankyne,667,6896,9.672273781902552
+HZDS,2,Opposition,rady,1407,6896,20.403132250580047
+HZDS,2,Opposition,návrhu,1305,6896,18.92401392111369
+HZDS,2,Opposition,to,5811,6896,84.26624129930394
+HZDS,2,Opposition,ale,4344,6896,62.99303944315545
+HZDS,2,Opposition,by,4154,6896,60.23781902552204
+HZDS,2,Opposition,keď,3420,6896,49.593967517401396
+HZDS,2,Opposition,si,4523,6896,65.58874709976799
+HZDS,2,Opposition,tak,4138,6896,60.00580046403712
+HZDS,2,Opposition,čo,3721,6896,53.958816705336424
+HZDS,2,Opposition,ja,3125,6896,45.3161252900232
+HZDS,2,Opposition,tu,3499,6896,50.73955916473318
+HZDS,2,Opposition,je,5731,6896,83.10614849187935
+HZDS,2,Opposition,rady slovenskej,528,6896,7.65661252900232
+HZDS,2,Opposition,slovenskej republiky,1852,6896,26.85614849187935
+HZDS,2,Opposition,gestorský výbor,132,6896,1.91415313225058
+HZDS,2,Opposition,národnej rady,1141,6896,16.54582366589327
+HZDS,2,Opposition,páni poslanci,595,6896,8.628190255220417
+HZDS,2,Opposition,návrh zákona,518,6896,7.5116009280742455
+HZDS,2,Opposition,národná rada,682,6896,9.889791183294664
+HZDS,2,Opposition,výbor národnej,82,6896,1.1890951276102089
+HZDS,2,Opposition,znení neskorších,81,6896,1.1745939675174013
+HZDS,2,Opposition,neskorších predpisov,74,6896,1.0730858468677493
+HZDS,2,Opposition,je to,2655,6896,38.50058004640371
+HZDS,2,Opposition,nie je,2460,6896,35.672853828306266
+HZDS,2,Opposition,by som,2345,6896,34.00522041763341
+HZDS,2,Opposition,to je,2018,6896,29.26334106728538
+HZDS,2,Opposition,na to,1869,6896,27.102668213457076
+HZDS,2,Opposition,pán minister,1423,6896,20.635150812064964
+HZDS,2,Opposition,to že,1501,6896,21.766241299303946
+HZDS,2,Opposition,že sa,1694,6896,24.564965197215777
+HZDS,2,Opposition,to čo,1472,6896,21.34570765661253
+HZDS,2,Opposition,že to,1152,6896,16.705336426914155
+HZDS,3,Opposition,hlasovať,388,2085,18.609112709832136
+HZDS,3,Opposition,výboru,417,2085,20.0
+HZDS,3,Opposition,republiky,799,2085,38.32134292565947
+HZDS,3,Opposition,výbor,311,2085,14.916067146282973
+HZDS,3,Opposition,gestorský,160,2085,7.6738609112709835
+HZDS,3,Opposition,návrh,904,2085,43.357314148681056
+HZDS,3,Opposition,slovenskej,850,2085,40.7673860911271
+HZDS,3,Opposition,poslankyne,332,2085,15.92326139088729
+HZDS,3,Opposition,rady,669,2085,32.0863309352518
+HZDS,3,Opposition,návrhu,665,2085,31.894484412470025
+HZDS,3,Opposition,to,1375,2085,65.94724220623502
+HZDS,3,Opposition,ale,1084,2085,51.99040767386091
+HZDS,3,Opposition,by,1040,2085,49.88009592326139
+HZDS,3,Opposition,keď,764,2085,36.642685851318944
+HZDS,3,Opposition,si,1064,2085,51.03117505995204
+HZDS,3,Opposition,tak,954,2085,45.75539568345324
+HZDS,3,Opposition,čo,881,2085,42.25419664268585
+HZDS,3,Opposition,ja,900,2085,43.16546762589928
+HZDS,3,Opposition,tu,730,2085,35.01199040767386
+HZDS,3,Opposition,je,1446,2085,69.35251798561151
+HZDS,3,Opposition,rady slovenskej,355,2085,17.026378896882495
+HZDS,3,Opposition,slovenskej republiky,775,2085,37.170263788968825
+HZDS,3,Opposition,gestorský výbor,156,2085,7.482014388489208
+HZDS,3,Opposition,národnej rady,618,2085,29.640287769784173
+HZDS,3,Opposition,páni poslanci,253,2085,12.134292565947241
+HZDS,3,Opposition,návrh zákona,290,2085,13.908872901678658
+HZDS,3,Opposition,národná rada,342,2085,16.402877697841728
+HZDS,3,Opposition,výbor národnej,141,2085,6.762589928057554
+HZDS,3,Opposition,znení neskorších,138,2085,6.618705035971223
+HZDS,3,Opposition,neskorších predpisov,138,2085,6.618705035971223
+HZDS,3,Opposition,je to,660,2085,31.654676258992804
+HZDS,3,Opposition,nie je,630,2085,30.215827338129497
+HZDS,3,Opposition,by som,612,2085,29.35251798561151
+HZDS,3,Opposition,to je,446,2085,21.390887290167864
+HZDS,3,Opposition,na to,503,2085,24.124700239808153
+HZDS,3,Opposition,pán minister,552,2085,26.47482014388489
+HZDS,3,Opposition,to že,378,2085,18.1294964028777
+HZDS,3,Opposition,že sa,350,2085,16.786570743405274
+HZDS,3,Opposition,to čo,322,2085,15.443645083932854
+HZDS,3,Opposition,že to,243,2085,11.654676258992806
+HZDS,4,Government,hlasovať,273,1481,18.433490884537473
+HZDS,4,Government,výboru,305,1481,20.594193112761648
+HZDS,4,Government,republiky,433,1481,29.237002025658338
+HZDS,4,Government,výbor,202,1481,13.63943281566509
+HZDS,4,Government,gestorský,148,1481,9.9932478055368
+HZDS,4,Government,návrh,590,1481,39.83794733288319
+HZDS,4,Government,slovenskej,445,1481,30.047265361242403
+HZDS,4,Government,poslankyne,261,1481,17.62322754895341
+HZDS,4,Government,rady,386,1481,26.063470627954086
+HZDS,4,Government,návrhu,391,1481,26.40108035111411
+HZDS,4,Government,to,1018,1481,68.7373396353815
+HZDS,4,Government,ale,769,1481,51.924375422012155
+HZDS,4,Government,by,735,1481,49.62862930452397
+HZDS,4,Government,keď,472,1481,31.87035786630655
+HZDS,4,Government,si,748,1481,50.50641458474004
+HZDS,4,Government,tak,607,1481,40.98582039162728
+HZDS,4,Government,čo,656,1481,44.29439567859554
+HZDS,4,Government,ja,650,1481,43.88926401080351
+HZDS,4,Government,tu,511,1481,34.50371370695476
+HZDS,4,Government,je,1064,1481,71.84334908845375
+HZDS,4,Government,rady slovenskej,242,1481,16.34031060094531
+HZDS,4,Government,slovenskej republiky,415,1481,28.021607022282243
+HZDS,4,Government,gestorský výbor,144,1481,9.723160027008777
+HZDS,4,Government,národnej rady,344,1481,23.22754895340986
+HZDS,4,Government,páni poslanci,211,1481,14.24713031735314
+HZDS,4,Government,návrh zákona,204,1481,13.774476704929102
+HZDS,4,Government,národná rada,184,1481,12.424037812288994
+HZDS,4,Government,výbor národnej,114,1481,7.697501688048616
+HZDS,4,Government,znení neskorších,105,1481,7.089804186360567
+HZDS,4,Government,neskorších predpisov,104,1481,7.022282241728562
+HZDS,4,Government,je to,470,1481,31.735313977042537
+HZDS,4,Government,nie je,405,1481,27.346387575962186
+HZDS,4,Government,by som,415,1481,28.021607022282243
+HZDS,4,Government,to je,350,1481,23.632680621201892
+HZDS,4,Government,na to,290,1481,19.581363943281566
+HZDS,4,Government,pán minister,164,1481,11.073598919648886
+HZDS,4,Government,to že,231,1481,15.597569209993248
+HZDS,4,Government,že sa,210,1481,14.179608372721134
+HZDS,4,Government,to čo,208,1481,14.044564483457124
+HZDS,4,Government,že to,185,1481,12.491559756921
+HZDS,5,Opposition,hlasovať,0,3,0.0
+HZDS,5,Opposition,výboru,0,3,0.0
+HZDS,5,Opposition,republiky,3,3,100.0
+HZDS,5,Opposition,výbor,0,3,0.0
+HZDS,5,Opposition,gestorský,0,3,0.0
+HZDS,5,Opposition,návrh,2,3,66.66666666666667
+HZDS,5,Opposition,slovenskej,3,3,100.0
+HZDS,5,Opposition,poslankyne,3,3,100.0
+HZDS,5,Opposition,rady,1,3,33.333333333333336
+HZDS,5,Opposition,návrhu,3,3,100.0
+HZDS,5,Opposition,to,3,3,100.0
+HZDS,5,Opposition,ale,2,3,66.66666666666667
+HZDS,5,Opposition,by,2,3,66.66666666666667
+HZDS,5,Opposition,keď,1,3,33.333333333333336
+HZDS,5,Opposition,si,2,3,66.66666666666667
+HZDS,5,Opposition,tak,1,3,33.333333333333336
+HZDS,5,Opposition,čo,3,3,100.0
+HZDS,5,Opposition,ja,0,3,0.0
+HZDS,5,Opposition,tu,0,3,0.0
+HZDS,5,Opposition,je,3,3,100.0
+HZDS,5,Opposition,rady slovenskej,0,3,0.0
+HZDS,5,Opposition,slovenskej republiky,3,3,100.0
+HZDS,5,Opposition,gestorský výbor,0,3,0.0
+HZDS,5,Opposition,národnej rady,1,3,33.333333333333336
+HZDS,5,Opposition,páni poslanci,3,3,100.0
+HZDS,5,Opposition,návrh zákona,0,3,0.0
+HZDS,5,Opposition,národná rada,1,3,33.333333333333336
+HZDS,5,Opposition,výbor národnej,0,3,0.0
+HZDS,5,Opposition,znení neskorších,0,3,0.0
+HZDS,5,Opposition,neskorších predpisov,0,3,0.0
+HZDS,5,Opposition,je to,1,3,33.333333333333336
+HZDS,5,Opposition,nie je,1,3,33.333333333333336
+HZDS,5,Opposition,by som,1,3,33.333333333333336
+HZDS,5,Opposition,to je,2,3,66.66666666666667
+HZDS,5,Opposition,na to,1,3,33.333333333333336
+HZDS,5,Opposition,pán minister,0,3,0.0
+HZDS,5,Opposition,to že,1,3,33.333333333333336
+HZDS,5,Opposition,že sa,1,3,33.333333333333336
+HZDS,5,Opposition,to čo,0,3,0.0
+HZDS,5,Opposition,že to,0,3,0.0
+HZDS,6,Opposition,hlasovať,0,3,0.0
+HZDS,6,Opposition,výboru,2,3,66.66666666666667
+HZDS,6,Opposition,republiky,2,3,66.66666666666667
+HZDS,6,Opposition,výbor,0,3,0.0
+HZDS,6,Opposition,gestorský,0,3,0.0
+HZDS,6,Opposition,návrh,1,3,33.333333333333336
+HZDS,6,Opposition,slovenskej,3,3,100.0
+HZDS,6,Opposition,poslankyne,3,3,100.0
+HZDS,6,Opposition,rady,1,3,33.333333333333336
+HZDS,6,Opposition,návrhu,2,3,66.66666666666667
+HZDS,6,Opposition,to,3,3,100.0
+HZDS,6,Opposition,ale,3,3,100.0
+HZDS,6,Opposition,by,1,3,33.333333333333336
+HZDS,6,Opposition,keď,1,3,33.333333333333336
+HZDS,6,Opposition,si,2,3,66.66666666666667
+HZDS,6,Opposition,tak,3,3,100.0
+HZDS,6,Opposition,čo,3,3,100.0
+HZDS,6,Opposition,ja,1,3,33.333333333333336
+HZDS,6,Opposition,tu,1,3,33.333333333333336
+HZDS,6,Opposition,je,3,3,100.0
+HZDS,6,Opposition,rady slovenskej,1,3,33.333333333333336
+HZDS,6,Opposition,slovenskej republiky,2,3,66.66666666666667
+HZDS,6,Opposition,gestorský výbor,0,3,0.0
+HZDS,6,Opposition,národnej rady,1,3,33.333333333333336
+HZDS,6,Opposition,páni poslanci,3,3,100.0
+HZDS,6,Opposition,návrh zákona,0,3,0.0
+HZDS,6,Opposition,národná rada,0,3,0.0
+HZDS,6,Opposition,výbor národnej,0,3,0.0
+HZDS,6,Opposition,znení neskorších,1,3,33.333333333333336
+HZDS,6,Opposition,neskorších predpisov,1,3,33.333333333333336
+HZDS,6,Opposition,je to,1,3,33.333333333333336
+HZDS,6,Opposition,nie je,2,3,66.66666666666667
+HZDS,6,Opposition,by som,0,3,0.0
+HZDS,6,Opposition,to je,1,3,33.333333333333336
+HZDS,6,Opposition,na to,2,3,66.66666666666667
+HZDS,6,Opposition,pán minister,1,3,33.333333333333336
+HZDS,6,Opposition,to že,1,3,33.333333333333336
+HZDS,6,Opposition,že sa,0,3,0.0
+HZDS,6,Opposition,to čo,1,3,33.333333333333336
+HZDS,6,Opposition,že to,0,3,0.0
+HZDS-RSS,1,Government,hlasovať,947,5149,18.391920761312875
+HZDS-RSS,1,Government,výboru,811,5149,15.750631190522432
+HZDS-RSS,1,Government,republiky,1644,5149,31.928529811613906
+HZDS-RSS,1,Government,výbor,743,5149,14.42998640512721
+HZDS-RSS,1,Government,gestorský,267,5149,5.185472907360652
+HZDS-RSS,1,Government,návrh,2222,5149,43.15401048747329
+HZDS-RSS,1,Government,slovenskej,1788,5149,34.72518935715673
+HZDS-RSS,1,Government,poslankyne,877,5149,17.03243348222956
+HZDS-RSS,1,Government,rady,1433,5149,27.830646727519905
+HZDS-RSS,1,Government,návrhu,1405,5149,27.28685181588658
+HZDS-RSS,1,Government,to,2907,5149,56.457564575645755
+HZDS-RSS,1,Government,ale,1798,5149,34.919401825597205
+HZDS-RSS,1,Government,by,2022,5149,39.269761118663816
+HZDS-RSS,1,Government,keď,1155,5149,22.431540104874735
+HZDS-RSS,1,Government,si,1847,5149,35.871042920955524
+HZDS-RSS,1,Government,tak,1679,5149,32.60827345115556
+HZDS-RSS,1,Government,čo,1310,5149,25.441833365702077
+HZDS-RSS,1,Government,ja,756,5149,14.682462614099824
+HZDS-RSS,1,Government,tu,1250,5149,24.276558555059236
+HZDS-RSS,1,Government,je,2997,5149,58.205476791610025
+HZDS-RSS,1,Government,rady slovenskej,953,5149,18.50844824237716
+HZDS-RSS,1,Government,slovenskej republiky,1577,5149,30.627306273062732
+HZDS-RSS,1,Government,gestorský výbor,258,5149,5.010681685764226
+HZDS-RSS,1,Government,národnej rady,1342,5149,26.063313264711596
+HZDS-RSS,1,Government,páni poslanci,673,5149,13.070499126043892
+HZDS-RSS,1,Government,návrh zákona,553,5149,10.739949504758206
+HZDS-RSS,1,Government,národná rada,718,5149,13.944455234026025
+HZDS-RSS,1,Government,výbor národnej,374,5149,7.263546319673723
+HZDS-RSS,1,Government,znení neskorších,304,5149,5.904059040590406
+HZDS-RSS,1,Government,neskorších predpisov,303,5149,5.884637793746358
+HZDS-RSS,1,Government,je to,1043,5149,20.256360458341426
+HZDS-RSS,1,Government,nie je,1053,5149,20.4505729267819
+HZDS-RSS,1,Government,by som,1184,5149,22.99475626335211
+HZDS-RSS,1,Government,to je,810,5149,15.731209943678385
+HZDS-RSS,1,Government,na to,750,5149,14.565935133035541
+HZDS-RSS,1,Government,pán minister,325,5149,6.311905224315401
+HZDS-RSS,1,Government,to že,609,5149,11.827539328024859
+HZDS-RSS,1,Government,že sa,635,5149,12.332491745970092
+HZDS-RSS,1,Government,to čo,431,5149,8.370557389784425
+HZDS-RSS,1,Government,že to,354,5149,6.875121382792775
+HZDS-RSS,1,Opposition,hlasovať,4,26,15.384615384615385
+HZDS-RSS,1,Opposition,výboru,7,26,26.923076923076923
+HZDS-RSS,1,Opposition,republiky,6,26,23.076923076923077
+HZDS-RSS,1,Opposition,výbor,4,26,15.384615384615385
+HZDS-RSS,1,Opposition,gestorský,0,26,0.0
+HZDS-RSS,1,Opposition,návrh,5,26,19.23076923076923
+HZDS-RSS,1,Opposition,slovenskej,8,26,30.76923076923077
+HZDS-RSS,1,Opposition,poslankyne,3,26,11.538461538461538
+HZDS-RSS,1,Opposition,rady,10,26,38.46153846153846
+HZDS-RSS,1,Opposition,návrhu,1,26,3.8461538461538463
+HZDS-RSS,1,Opposition,to,9,26,34.61538461538461
+HZDS-RSS,1,Opposition,ale,3,26,11.538461538461538
+HZDS-RSS,1,Opposition,by,8,26,30.76923076923077
+HZDS-RSS,1,Opposition,keď,1,26,3.8461538461538463
+HZDS-RSS,1,Opposition,si,5,26,19.23076923076923
+HZDS-RSS,1,Opposition,tak,1,26,3.8461538461538463
+HZDS-RSS,1,Opposition,čo,2,26,7.6923076923076925
+HZDS-RSS,1,Opposition,ja,0,26,0.0
+HZDS-RSS,1,Opposition,tu,5,26,19.23076923076923
+HZDS-RSS,1,Opposition,je,11,26,42.30769230769231
+HZDS-RSS,1,Opposition,rady slovenskej,6,26,23.076923076923077
+HZDS-RSS,1,Opposition,slovenskej republiky,6,26,23.076923076923077
+HZDS-RSS,1,Opposition,gestorský výbor,0,26,0.0
+HZDS-RSS,1,Opposition,národnej rady,10,26,38.46153846153846
+HZDS-RSS,1,Opposition,páni poslanci,4,26,15.384615384615385
+HZDS-RSS,1,Opposition,návrh zákona,0,26,0.0
+HZDS-RSS,1,Opposition,národná rada,8,26,30.76923076923077
+HZDS-RSS,1,Opposition,výbor národnej,0,26,0.0
+HZDS-RSS,1,Opposition,znení neskorších,0,26,0.0
+HZDS-RSS,1,Opposition,neskorších predpisov,0,26,0.0
+HZDS-RSS,1,Opposition,je to,0,26,0.0
+HZDS-RSS,1,Opposition,nie je,2,26,7.6923076923076925
+HZDS-RSS,1,Opposition,by som,4,26,15.384615384615385
+HZDS-RSS,1,Opposition,to je,2,26,7.6923076923076925
+HZDS-RSS,1,Opposition,na to,3,26,11.538461538461538
+HZDS-RSS,1,Opposition,pán minister,0,26,0.0
+HZDS-RSS,1,Opposition,to že,0,26,0.0
+HZDS-RSS,1,Opposition,že sa,0,26,0.0
+HZDS-RSS,1,Opposition,to čo,1,26,3.8461538461538463
+HZDS-RSS,1,Opposition,že to,0,26,0.0
+KDH,1,Government,hlasovať,1,23,4.3478260869565215
+KDH,1,Government,výboru,9,23,39.130434782608695
+KDH,1,Government,republiky,1,23,4.3478260869565215
+KDH,1,Government,výbor,4,23,17.391304347826086
+KDH,1,Government,gestorský,0,23,0.0
+KDH,1,Government,návrh,2,23,8.695652173913043
+KDH,1,Government,slovenskej,1,23,4.3478260869565215
+KDH,1,Government,poslankyne,0,23,0.0
+KDH,1,Government,rady,3,23,13.043478260869565
+KDH,1,Government,návrhu,2,23,8.695652173913043
+KDH,1,Government,to,10,23,43.47826086956522
+KDH,1,Government,ale,9,23,39.130434782608695
+KDH,1,Government,by,10,23,43.47826086956522
+KDH,1,Government,keď,4,23,17.391304347826086
+KDH,1,Government,si,5,23,21.73913043478261
+KDH,1,Government,tak,4,23,17.391304347826086
+KDH,1,Government,čo,2,23,8.695652173913043
+KDH,1,Government,ja,1,23,4.3478260869565215
+KDH,1,Government,tu,6,23,26.08695652173913
+KDH,1,Government,je,10,23,43.47826086956522
+KDH,1,Government,rady slovenskej,1,23,4.3478260869565215
+KDH,1,Government,slovenskej republiky,1,23,4.3478260869565215
+KDH,1,Government,gestorský výbor,0,23,0.0
+KDH,1,Government,národnej rady,3,23,13.043478260869565
+KDH,1,Government,páni poslanci,0,23,0.0
+KDH,1,Government,návrh zákona,0,23,0.0
+KDH,1,Government,národná rada,0,23,0.0
+KDH,1,Government,výbor národnej,1,23,4.3478260869565215
+KDH,1,Government,znení neskorších,0,23,0.0
+KDH,1,Government,neskorších predpisov,0,23,0.0
+KDH,1,Government,je to,1,23,4.3478260869565215
+KDH,1,Government,nie je,3,23,13.043478260869565
+KDH,1,Government,by som,6,23,26.08695652173913
+KDH,1,Government,to je,1,23,4.3478260869565215
+KDH,1,Government,na to,0,23,0.0
+KDH,1,Government,pán minister,0,23,0.0
+KDH,1,Government,to že,1,23,4.3478260869565215
+KDH,1,Government,že sa,2,23,8.695652173913043
+KDH,1,Government,to čo,0,23,0.0
+KDH,1,Government,že to,1,23,4.3478260869565215
+KDH,1,Opposition,hlasovať,248,1944,12.757201646090534
+KDH,1,Opposition,výboru,215,1944,11.059670781893004
+KDH,1,Opposition,republiky,514,1944,26.440329218106996
+KDH,1,Opposition,výbor,139,1944,7.150205761316872
+KDH,1,Opposition,gestorský,15,1944,0.7716049382716049
+KDH,1,Opposition,návrh,646,1944,33.23045267489712
+KDH,1,Opposition,slovenskej,573,1944,29.47530864197531
+KDH,1,Opposition,poslankyne,111,1944,5.709876543209877
+KDH,1,Opposition,rady,432,1944,22.22222222222222
+KDH,1,Opposition,návrhu,436,1944,22.42798353909465
+KDH,1,Opposition,to,1319,1944,67.84979423868313
+KDH,1,Opposition,ale,907,1944,46.65637860082305
+KDH,1,Opposition,by,892,1944,45.88477366255144
+KDH,1,Opposition,keď,656,1944,33.74485596707819
+KDH,1,Opposition,si,846,1944,43.51851851851852
+KDH,1,Opposition,tak,717,1944,36.882716049382715
+KDH,1,Opposition,čo,705,1944,36.26543209876543
+KDH,1,Opposition,ja,347,1944,17.849794238683128
+KDH,1,Opposition,tu,640,1944,32.92181069958848
+KDH,1,Opposition,je,1314,1944,67.5925925925926
+KDH,1,Opposition,rady slovenskej,163,1944,8.38477366255144
+KDH,1,Opposition,slovenskej republiky,470,1944,24.17695473251029
+KDH,1,Opposition,gestorský výbor,15,1944,0.7716049382716049
+KDH,1,Opposition,národnej rady,375,1944,19.290123456790123
+KDH,1,Opposition,páni poslanci,78,1944,4.012345679012346
+KDH,1,Opposition,návrh zákona,170,1944,8.74485596707819
+KDH,1,Opposition,národná rada,282,1944,14.506172839506172
+KDH,1,Opposition,výbor národnej,29,1944,1.491769547325103
+KDH,1,Opposition,znení neskorších,33,1944,1.6975308641975309
+KDH,1,Opposition,neskorších predpisov,32,1944,1.646090534979424
+KDH,1,Opposition,je to,515,1944,26.491769547325102
+KDH,1,Opposition,nie je,504,1944,25.925925925925927
+KDH,1,Opposition,by som,477,1944,24.537037037037038
+KDH,1,Opposition,to je,310,1944,15.946502057613168
+KDH,1,Opposition,na to,358,1944,18.415637860082306
+KDH,1,Opposition,pán minister,303,1944,15.58641975308642
+KDH,1,Opposition,to že,291,1944,14.969135802469136
+KDH,1,Opposition,že sa,285,1944,14.660493827160494
+KDH,1,Opposition,to čo,205,1944,10.545267489711934
+KDH,1,Opposition,že to,156,1944,8.024691358024691
+KDH,3,Government,hlasovať,490,1792,27.34375
+KDH,3,Government,výboru,418,1792,23.325892857142858
+KDH,3,Government,republiky,556,1792,31.026785714285715
+KDH,3,Government,výbor,355,1792,19.810267857142858
+KDH,3,Government,gestorský,270,1792,15.066964285714286
+KDH,3,Government,návrh,995,1792,55.52455357142857
+KDH,3,Government,slovenskej,582,1792,32.47767857142857
+KDH,3,Government,poslankyne,531,1792,29.631696428571427
+KDH,3,Government,rady,501,1792,27.957589285714285
+KDH,3,Government,návrhu,740,1792,41.294642857142854
+KDH,3,Government,to,847,1792,47.265625
+KDH,3,Government,ale,596,1792,33.25892857142857
+KDH,3,Government,by,599,1792,33.426339285714285
+KDH,3,Government,keď,331,1792,18.470982142857142
+KDH,3,Government,si,583,1792,32.533482142857146
+KDH,3,Government,tak,520,1792,29.017857142857142
+KDH,3,Government,čo,412,1792,22.991071428571427
+KDH,3,Government,ja,463,1792,25.837053571428573
+KDH,3,Government,tu,303,1792,16.908482142857142
+KDH,3,Government,je,998,1792,55.691964285714285
+KDH,3,Government,rady slovenskej,266,1792,14.84375
+KDH,3,Government,slovenskej republiky,543,1792,30.301339285714285
+KDH,3,Government,gestorský výbor,263,1792,14.676339285714286
+KDH,3,Government,národnej rady,447,1792,24.944196428571427
+KDH,3,Government,páni poslanci,551,1792,30.747767857142858
+KDH,3,Government,návrh zákona,502,1792,28.013392857142858
+KDH,3,Government,národná rada,338,1792,18.861607142857142
+KDH,3,Government,výbor národnej,178,1792,9.933035714285714
+KDH,3,Government,znení neskorších,131,1792,7.310267857142857
+KDH,3,Government,neskorších predpisov,130,1792,7.254464285714286
+KDH,3,Government,je to,315,1792,17.578125
+KDH,3,Government,nie je,356,1792,19.866071428571427
+KDH,3,Government,by som,320,1792,17.857142857142858
+KDH,3,Government,to je,251,1792,14.006696428571429
+KDH,3,Government,na to,207,1792,11.551339285714286
+KDH,3,Government,pán minister,209,1792,11.662946428571429
+KDH,3,Government,to že,172,1792,9.598214285714286
+KDH,3,Government,že sa,159,1792,8.872767857142858
+KDH,3,Government,to čo,107,1792,5.970982142857143
+KDH,3,Government,že to,126,1792,7.03125
+KDH,4,Opposition,hlasovať,277,2165,12.79445727482679
+KDH,4,Opposition,výboru,209,2165,9.653579676674365
+KDH,4,Opposition,republiky,407,2165,18.79907621247113
+KDH,4,Opposition,výbor,147,2165,6.789838337182448
+KDH,4,Opposition,gestorský,77,2165,3.556581986143187
+KDH,4,Opposition,návrh,925,2165,42.725173210161664
+KDH,4,Opposition,slovenskej,474,2165,21.893764434180138
+KDH,4,Opposition,poslankyne,254,2165,11.732101616628176
+KDH,4,Opposition,rady,412,2165,19.03002309468822
+KDH,4,Opposition,návrhu,619,2165,28.59122401847575
+KDH,4,Opposition,to,1764,2165,81.47806004618937
+KDH,4,Opposition,ale,1473,2165,68.03695150115473
+KDH,4,Opposition,by,1357,2165,62.67898383371824
+KDH,4,Opposition,keď,1127,2165,52.0554272517321
+KDH,4,Opposition,si,1309,2165,60.46189376443418
+KDH,4,Opposition,tak,1317,2165,60.83140877598152
+KDH,4,Opposition,čo,1083,2165,50.02309468822171
+KDH,4,Opposition,ja,1211,2165,55.93533487297921
+KDH,4,Opposition,tu,958,2165,44.249422632794456
+KDH,4,Opposition,je,1769,2165,81.70900692840647
+KDH,4,Opposition,rady slovenskej,117,2165,5.404157043879907
+KDH,4,Opposition,slovenskej republiky,375,2165,17.321016166281755
+KDH,4,Opposition,gestorský výbor,76,2165,3.510392609699769
+KDH,4,Opposition,národnej rady,361,2165,16.674364896073904
+KDH,4,Opposition,páni poslanci,218,2165,10.069284064665126
+KDH,4,Opposition,návrh zákona,325,2165,15.011547344110854
+KDH,4,Opposition,národná rada,180,2165,8.314087759815243
+KDH,4,Opposition,výbor národnej,46,2165,2.1247113163972284
+KDH,4,Opposition,znení neskorších,59,2165,2.725173210161663
+KDH,4,Opposition,neskorších predpisov,60,2165,2.771362586605081
+KDH,4,Opposition,je to,860,2165,39.722863741339495
+KDH,4,Opposition,nie je,819,2165,37.82909930715935
+KDH,4,Opposition,by som,788,2165,36.39722863741339
+KDH,4,Opposition,to je,760,2165,35.10392609699769
+KDH,4,Opposition,na to,602,2165,27.806004618937646
+KDH,4,Opposition,pán minister,418,2165,19.30715935334873
+KDH,4,Opposition,to že,469,2165,21.662817551963048
+KDH,4,Opposition,že sa,428,2165,19.76905311778291
+KDH,4,Opposition,to čo,333,2165,15.381062355658198
+KDH,4,Opposition,že to,413,2165,19.07621247113164
+KDH,5,Government,hlasovať,219,813,26.937269372693727
+KDH,5,Government,výboru,169,813,20.78720787207872
+KDH,5,Government,republiky,245,813,30.13530135301353
+KDH,5,Government,výbor,148,813,18.204182041820417
+KDH,5,Government,gestorský,108,813,13.284132841328413
+KDH,5,Government,návrh,378,813,46.494464944649444
+KDH,5,Government,slovenskej,261,813,32.103321033210335
+KDH,5,Government,poslankyne,117,813,14.391143911439114
+KDH,5,Government,rady,231,813,28.41328413284133
+KDH,5,Government,návrhu,294,813,36.162361623616235
+KDH,5,Government,to,476,813,58.54858548585486
+KDH,5,Government,ale,359,813,44.15744157441574
+KDH,5,Government,by,301,813,37.02337023370234
+KDH,5,Government,keď,241,813,29.64329643296433
+KDH,5,Government,si,327,813,40.22140221402214
+KDH,5,Government,tak,343,813,42.189421894218945
+KDH,5,Government,čo,247,813,30.38130381303813
+KDH,5,Government,ja,328,813,40.34440344403444
+KDH,5,Government,tu,193,813,23.739237392373923
+KDH,5,Government,je,502,813,61.74661746617466
+KDH,5,Government,rady slovenskej,129,813,15.867158671586715
+KDH,5,Government,slovenskej republiky,240,813,29.52029520295203
+KDH,5,Government,gestorský výbor,104,813,12.792127921279214
+KDH,5,Government,národnej rady,215,813,26.445264452644526
+KDH,5,Government,páni poslanci,123,813,15.129151291512915
+KDH,5,Government,návrh zákona,215,813,26.445264452644526
+KDH,5,Government,národná rada,156,813,19.18819188191882
+KDH,5,Government,výbor národnej,85,813,10.45510455104551
+KDH,5,Government,znení neskorších,74,813,9.102091020910208
+KDH,5,Government,neskorších predpisov,74,813,9.102091020910208
+KDH,5,Government,je to,194,813,23.862238622386222
+KDH,5,Government,nie je,171,813,21.03321033210332
+KDH,5,Government,by som,173,813,21.27921279212792
+KDH,5,Government,to je,149,813,18.32718327183272
+KDH,5,Government,na to,115,813,14.145141451414514
+KDH,5,Government,pán minister,89,813,10.947109471094711
+KDH,5,Government,to že,85,813,10.45510455104551
+KDH,5,Government,že sa,64,813,7.872078720787208
+KDH,5,Government,to čo,90,813,11.07011070110701
+KDH,5,Government,že to,88,813,10.824108241082412
+KDH,6,Opposition,hlasovať,205,2725,7.522935779816514
+KDH,6,Opposition,výboru,235,2725,8.623853211009175
+KDH,6,Opposition,republiky,506,2725,18.568807339449542
+KDH,6,Opposition,výbor,242,2725,8.880733944954128
+KDH,6,Opposition,gestorský,147,2725,5.394495412844036
+KDH,6,Opposition,návrh,1166,2725,42.788990825688074
+KDH,6,Opposition,slovenskej,550,2725,20.18348623853211
+KDH,6,Opposition,poslankyne,182,2725,6.678899082568807
+KDH,6,Opposition,rady,652,2725,23.926605504587155
+KDH,6,Opposition,návrhu,804,2725,29.504587155963304
+KDH,6,Opposition,to,2406,2725,88.29357798165138
+KDH,6,Opposition,ale,2092,2725,76.77064220183486
+KDH,6,Opposition,by,1825,2725,66.97247706422019
+KDH,6,Opposition,keď,1639,2725,60.14678899082569
+KDH,6,Opposition,si,1873,2725,68.73394495412845
+KDH,6,Opposition,tak,1933,2725,70.93577981651376
+KDH,6,Opposition,čo,1633,2725,59.92660550458716
+KDH,6,Opposition,ja,1997,2725,73.28440366972477
+KDH,6,Opposition,tu,1446,2725,53.06422018348624
+KDH,6,Opposition,je,2420,2725,88.80733944954129
+KDH,6,Opposition,rady slovenskej,195,2725,7.155963302752293
+KDH,6,Opposition,slovenskej republiky,468,2725,17.174311926605505
+KDH,6,Opposition,gestorský výbor,139,2725,5.10091743119266
+KDH,6,Opposition,národnej rady,543,2725,19.926605504587155
+KDH,6,Opposition,páni poslanci,179,2725,6.568807339449541
+KDH,6,Opposition,návrh zákona,527,2725,19.339449541284402
+KDH,6,Opposition,národná rada,234,2725,8.587155963302752
+KDH,6,Opposition,výbor národnej,125,2725,4.587155963302752
+KDH,6,Opposition,znení neskorších,121,2725,4.440366972477064
+KDH,6,Opposition,neskorších predpisov,121,2725,4.440366972477064
+KDH,6,Opposition,je to,1350,2725,49.54128440366973
+KDH,6,Opposition,nie je,1143,2725,41.944954128440365
+KDH,6,Opposition,by som,1132,2725,41.54128440366973
+KDH,6,Opposition,to je,1177,2725,43.19266055045872
+KDH,6,Opposition,na to,875,2725,32.11009174311926
+KDH,6,Opposition,pán minister,621,2725,22.788990825688074
+KDH,6,Opposition,to že,730,2725,26.788990825688074
+KDH,6,Opposition,že sa,624,2725,22.89908256880734
+KDH,6,Opposition,to čo,537,2725,19.706422018348626
+KDH,6,Opposition,že to,758,2725,27.81651376146789
+KDH,7,Opposition,hlasovať,1,2,50.0
+KDH,7,Opposition,výboru,1,2,50.0
+KDH,7,Opposition,republiky,1,2,50.0
+KDH,7,Opposition,výbor,1,2,50.0
+KDH,7,Opposition,gestorský,0,2,0.0
+KDH,7,Opposition,návrh,1,2,50.0
+KDH,7,Opposition,slovenskej,1,2,50.0
+KDH,7,Opposition,poslankyne,1,2,50.0
+KDH,7,Opposition,rady,1,2,50.0
+KDH,7,Opposition,návrhu,1,2,50.0
+KDH,7,Opposition,to,2,2,100.0
+KDH,7,Opposition,ale,2,2,100.0
+KDH,7,Opposition,by,2,2,100.0
+KDH,7,Opposition,keď,2,2,100.0
+KDH,7,Opposition,si,2,2,100.0
+KDH,7,Opposition,tak,2,2,100.0
+KDH,7,Opposition,čo,2,2,100.0
+KDH,7,Opposition,ja,2,2,100.0
+KDH,7,Opposition,tu,2,2,100.0
+KDH,7,Opposition,je,2,2,100.0
+KDH,7,Opposition,rady slovenskej,1,2,50.0
+KDH,7,Opposition,slovenskej republiky,1,2,50.0
+KDH,7,Opposition,gestorský výbor,0,2,0.0
+KDH,7,Opposition,národnej rady,1,2,50.0
+KDH,7,Opposition,páni poslanci,1,2,50.0
+KDH,7,Opposition,návrh zákona,0,2,0.0
+KDH,7,Opposition,národná rada,1,2,50.0
+KDH,7,Opposition,výbor národnej,0,2,0.0
+KDH,7,Opposition,znení neskorších,0,2,0.0
+KDH,7,Opposition,neskorších predpisov,0,2,0.0
+KDH,7,Opposition,je to,2,2,100.0
+KDH,7,Opposition,nie je,2,2,100.0
+KDH,7,Opposition,by som,1,2,50.0
+KDH,7,Opposition,to je,1,2,50.0
+KDH,7,Opposition,na to,1,2,50.0
+KDH,7,Opposition,pán minister,0,2,0.0
+KDH,7,Opposition,to že,1,2,50.0
+KDH,7,Opposition,že sa,1,2,50.0
+KDH,7,Opposition,to čo,1,2,50.0
+KDH,7,Opposition,že to,0,2,0.0
+MOST-HÍD,3,Opposition,hlasovať,0,68,0.0
+MOST-HÍD,3,Opposition,výboru,4,68,5.882352941176471
+MOST-HÍD,3,Opposition,republiky,55,68,80.88235294117646
+MOST-HÍD,3,Opposition,výbor,1,68,1.4705882352941178
+MOST-HÍD,3,Opposition,gestorský,0,68,0.0
+MOST-HÍD,3,Opposition,návrh,49,68,72.05882352941177
+MOST-HÍD,3,Opposition,slovenskej,57,68,83.82352941176471
+MOST-HÍD,3,Opposition,poslankyne,59,68,86.76470588235294
+MOST-HÍD,3,Opposition,rady,33,68,48.529411764705884
+MOST-HÍD,3,Opposition,návrhu,39,68,57.35294117647059
+MOST-HÍD,3,Opposition,to,38,68,55.88235294117647
+MOST-HÍD,3,Opposition,ale,13,68,19.11764705882353
+MOST-HÍD,3,Opposition,by,18,68,26.470588235294116
+MOST-HÍD,3,Opposition,keď,14,68,20.58823529411765
+MOST-HÍD,3,Opposition,si,37,68,54.411764705882355
+MOST-HÍD,3,Opposition,tak,16,68,23.529411764705884
+MOST-HÍD,3,Opposition,čo,12,68,17.647058823529413
+MOST-HÍD,3,Opposition,ja,7,68,10.294117647058824
+MOST-HÍD,3,Opposition,tu,3,68,4.411764705882353
+MOST-HÍD,3,Opposition,je,56,68,82.3529411764706
+MOST-HÍD,3,Opposition,rady slovenskej,21,68,30.88235294117647
+MOST-HÍD,3,Opposition,slovenskej republiky,55,68,80.88235294117646
+MOST-HÍD,3,Opposition,gestorský výbor,0,68,0.0
+MOST-HÍD,3,Opposition,národnej rady,26,68,38.23529411764706
+MOST-HÍD,3,Opposition,páni poslanci,58,68,85.29411764705883
+MOST-HÍD,3,Opposition,návrh zákona,42,68,61.76470588235294
+MOST-HÍD,3,Opposition,národná rada,1,68,1.4705882352941178
+MOST-HÍD,3,Opposition,výbor národnej,0,68,0.0
+MOST-HÍD,3,Opposition,znení neskorších,11,68,16.176470588235293
+MOST-HÍD,3,Opposition,neskorších predpisov,11,68,16.176470588235293
+MOST-HÍD,3,Opposition,je to,8,68,11.764705882352942
+MOST-HÍD,3,Opposition,nie je,11,68,16.176470588235293
+MOST-HÍD,3,Opposition,by som,13,68,19.11764705882353
+MOST-HÍD,3,Opposition,to je,3,68,4.411764705882353
+MOST-HÍD,3,Opposition,na to,24,68,35.294117647058826
+MOST-HÍD,3,Opposition,pán minister,0,68,0.0
+MOST-HÍD,3,Opposition,to že,20,68,29.41176470588235
+MOST-HÍD,3,Opposition,že sa,5,68,7.352941176470588
+MOST-HÍD,3,Opposition,to čo,1,68,1.4705882352941178
+MOST-HÍD,3,Opposition,že to,4,68,5.882352941176471
+MOST-HÍD,5,Government,hlasovať,120,572,20.97902097902098
+MOST-HÍD,5,Government,výboru,84,572,14.685314685314685
+MOST-HÍD,5,Government,republiky,194,572,33.91608391608391
+MOST-HÍD,5,Government,výbor,72,572,12.587412587412587
+MOST-HÍD,5,Government,gestorský,50,572,8.741258741258742
+MOST-HÍD,5,Government,návrh,261,572,45.62937062937063
+MOST-HÍD,5,Government,slovenskej,220,572,38.46153846153846
+MOST-HÍD,5,Government,poslankyne,97,572,16.958041958041957
+MOST-HÍD,5,Government,rady,165,572,28.846153846153847
+MOST-HÍD,5,Government,návrhu,200,572,34.96503496503497
+MOST-HÍD,5,Government,to,384,572,67.13286713286713
+MOST-HÍD,5,Government,ale,296,572,51.74825174825175
+MOST-HÍD,5,Government,by,243,572,42.48251748251748
+MOST-HÍD,5,Government,keď,211,572,36.88811188811189
+MOST-HÍD,5,Government,si,256,572,44.75524475524475
+MOST-HÍD,5,Government,tak,266,572,46.50349650349651
+MOST-HÍD,5,Government,čo,260,572,45.45454545454545
+MOST-HÍD,5,Government,ja,225,572,39.33566433566433
+MOST-HÍD,5,Government,tu,191,572,33.39160839160839
+MOST-HÍD,5,Government,je,402,572,70.27972027972028
+MOST-HÍD,5,Government,rady slovenskej,73,572,12.762237762237762
+MOST-HÍD,5,Government,slovenskej republiky,188,572,32.86713286713287
+MOST-HÍD,5,Government,gestorský výbor,50,572,8.741258741258742
+MOST-HÍD,5,Government,národnej rady,139,572,24.3006993006993
+MOST-HÍD,5,Government,páni poslanci,98,572,17.132867132867133
+MOST-HÍD,5,Government,návrh zákona,143,572,25.0
+MOST-HÍD,5,Government,národná rada,85,572,14.86013986013986
+MOST-HÍD,5,Government,výbor národnej,45,572,7.8671328671328675
+MOST-HÍD,5,Government,znení neskorších,59,572,10.314685314685315
+MOST-HÍD,5,Government,neskorších predpisov,59,572,10.314685314685315
+MOST-HÍD,5,Government,je to,182,572,31.818181818181817
+MOST-HÍD,5,Government,nie je,177,572,30.944055944055943
+MOST-HÍD,5,Government,by som,133,572,23.251748251748253
+MOST-HÍD,5,Government,to je,122,572,21.32867132867133
+MOST-HÍD,5,Government,na to,134,572,23.426573426573427
+MOST-HÍD,5,Government,pán minister,36,572,6.293706293706293
+MOST-HÍD,5,Government,to že,126,572,22.027972027972027
+MOST-HÍD,5,Government,že sa,84,572,14.685314685314685
+MOST-HÍD,5,Government,to čo,93,572,16.25874125874126
+MOST-HÍD,5,Government,že to,80,572,13.986013986013987
+MOST-HÍD,6,Opposition,hlasovať,60,899,6.674082313681868
+MOST-HÍD,6,Opposition,výboru,114,899,12.68075639599555
+MOST-HÍD,6,Opposition,republiky,197,899,21.913236929922135
+MOST-HÍD,6,Opposition,výbor,96,899,10.67853170189099
+MOST-HÍD,6,Opposition,gestorský,42,899,4.671857619577308
+MOST-HÍD,6,Opposition,návrh,345,899,38.37597330367075
+MOST-HÍD,6,Opposition,slovenskej,207,899,23.02558398220245
+MOST-HÍD,6,Opposition,poslankyne,59,899,6.562847608453837
+MOST-HÍD,6,Opposition,rady,182,899,20.24471635150167
+MOST-HÍD,6,Opposition,návrhu,220,899,24.47163515016685
+MOST-HÍD,6,Opposition,to,776,899,86.31813125695217
+MOST-HÍD,6,Opposition,ale,679,899,75.52836484983315
+MOST-HÍD,6,Opposition,by,573,899,63.73748609566184
+MOST-HÍD,6,Opposition,keď,556,899,61.84649610678532
+MOST-HÍD,6,Opposition,si,574,899,63.84872080088988
+MOST-HÍD,6,Opposition,tak,640,899,71.19021134593993
+MOST-HÍD,6,Opposition,čo,519,899,57.730812013348164
+MOST-HÍD,6,Opposition,ja,550,899,61.17908787541713
+MOST-HÍD,6,Opposition,tu,432,899,48.05339265850945
+MOST-HÍD,6,Opposition,je,792,899,88.09788654060067
+MOST-HÍD,6,Opposition,rady slovenskej,41,899,4.560622914349277
+MOST-HÍD,6,Opposition,slovenskej republiky,186,899,20.689655172413794
+MOST-HÍD,6,Opposition,gestorský výbor,42,899,4.671857619577308
+MOST-HÍD,6,Opposition,národnej rady,152,899,16.907675194660733
+MOST-HÍD,6,Opposition,páni poslanci,61,899,6.7853170189098995
+MOST-HÍD,6,Opposition,návrh zákona,155,899,17.24137931034483
+MOST-HÍD,6,Opposition,národná rada,84,899,9.343715239154616
+MOST-HÍD,6,Opposition,výbor národnej,25,899,2.7808676307007785
+MOST-HÍD,6,Opposition,znení neskorších,40,899,4.4493882091212456
+MOST-HÍD,6,Opposition,neskorších predpisov,40,899,4.4493882091212456
+MOST-HÍD,6,Opposition,je to,409,899,45.49499443826474
+MOST-HÍD,6,Opposition,nie je,390,899,43.38153503893215
+MOST-HÍD,6,Opposition,by som,331,899,36.818687430478306
+MOST-HÍD,6,Opposition,to je,361,899,40.155728587319246
+MOST-HÍD,6,Opposition,na to,353,899,39.265850945494996
+MOST-HÍD,6,Opposition,pán minister,259,899,28.809788654060068
+MOST-HÍD,6,Opposition,to že,334,899,37.152391546162406
+MOST-HÍD,6,Opposition,že sa,178,899,19.799777530589544
+MOST-HÍD,6,Opposition,to čo,195,899,21.690767519466075
+MOST-HÍD,6,Opposition,že to,229,899,25.47274749721913
+MOST-HÍD,7,Government,hlasovať,84,997,8.425275827482448
+MOST-HÍD,7,Government,výboru,120,997,12.036108324974924
+MOST-HÍD,7,Government,republiky,350,997,35.10531594784353
+MOST-HÍD,7,Government,výbor,124,997,12.437311935807422
+MOST-HÍD,7,Government,gestorský,99,997,9.929789368104313
+MOST-HÍD,7,Government,návrh,545,997,54.663991975927786
+MOST-HÍD,7,Government,slovenskej,371,997,37.211634904714145
+MOST-HÍD,7,Government,poslankyne,190,997,19.05717151454363
+MOST-HÍD,7,Government,rady,318,997,31.89568706118355
+MOST-HÍD,7,Government,návrhu,411,997,41.223671013039116
+MOST-HÍD,7,Government,to,748,997,75.02507522567703
+MOST-HÍD,7,Government,ale,620,997,62.18655967903711
+MOST-HÍD,7,Government,by,497,997,49.849548645937816
+MOST-HÍD,7,Government,keď,445,997,44.63390170511535
+MOST-HÍD,7,Government,si,536,997,53.761283851554666
+MOST-HÍD,7,Government,tak,585,997,58.676028084252756
+MOST-HÍD,7,Government,čo,513,997,51.4543630892678
+MOST-HÍD,7,Government,ja,499,997,50.050150451354064
+MOST-HÍD,7,Government,tu,374,997,37.512537612838514
+MOST-HÍD,7,Government,je,828,997,83.04914744232698
+MOST-HÍD,7,Government,rady slovenskej,158,997,15.847542627883652
+MOST-HÍD,7,Government,slovenskej republiky,342,997,34.302908726178536
+MOST-HÍD,7,Government,gestorský výbor,94,997,9.42828485456369
+MOST-HÍD,7,Government,národnej rady,274,997,27.482447342026077
+MOST-HÍD,7,Government,páni poslanci,169,997,16.95085255767302
+MOST-HÍD,7,Government,návrh zákona,308,997,30.892678034102307
+MOST-HÍD,7,Government,národná rada,169,997,16.95085255767302
+MOST-HÍD,7,Government,výbor národnej,50,997,5.015045135406218
+MOST-HÍD,7,Government,znení neskorších,131,997,13.139418254764292
+MOST-HÍD,7,Government,neskorších predpisov,129,997,12.938816449348044
+MOST-HÍD,7,Government,je to,377,997,37.81344032096289
+MOST-HÍD,7,Government,nie je,340,997,34.10230692076229
+MOST-HÍD,7,Government,by som,256,997,25.67703109327984
+MOST-HÍD,7,Government,to je,330,997,33.09929789368104
+MOST-HÍD,7,Government,na to,322,997,32.29689067201605
+MOST-HÍD,7,Government,pán minister,120,997,12.036108324974924
+MOST-HÍD,7,Government,to že,296,997,29.689067201604814
+MOST-HÍD,7,Government,že sa,163,997,16.349047141424272
+MOST-HÍD,7,Government,to čo,179,997,17.953861584754264
+MOST-HÍD,7,Government,že to,208,997,20.86258776328987
+SAS,5,Government,hlasovať,271,1361,19.91182953710507
+SAS,5,Government,výboru,197,1361,14.474650991917708
+SAS,5,Government,republiky,420,1361,30.85966201322557
+SAS,5,Government,výbor,157,1361,11.535635562086702
+SAS,5,Government,gestorský,118,1361,8.67009551800147
+SAS,5,Government,návrh,591,1361,43.423952975753124
+SAS,5,Government,slovenskej,443,1361,32.5495958853784
+SAS,5,Government,poslankyne,187,1361,13.739897134459955
+SAS,5,Government,rady,329,1361,24.17340191036003
+SAS,5,Government,návrhu,424,1361,31.15356355620867
+SAS,5,Government,to,866,1361,63.629684055841295
+SAS,5,Government,ale,556,1361,40.85231447465099
+SAS,5,Government,by,657,1361,48.27332843497428
+SAS,5,Government,keď,406,1361,29.831006612784716
+SAS,5,Government,si,721,1361,52.97575312270389
+SAS,5,Government,tak,662,1361,48.64070536370316
+SAS,5,Government,čo,511,1361,37.54592211609111
+SAS,5,Government,ja,584,1361,42.9096252755327
+SAS,5,Government,tu,402,1361,29.537105069801616
+SAS,5,Government,je,898,1361,65.9808963997061
+SAS,5,Government,rady slovenskej,216,1361,15.870683321087435
+SAS,5,Government,slovenskej republiky,404,1361,29.684055841293166
+SAS,5,Government,gestorský výbor,118,1361,8.67009551800147
+SAS,5,Government,národnej rady,286,1361,21.0139603232917
+SAS,5,Government,páni poslanci,170,1361,12.490815576781777
+SAS,5,Government,návrh zákona,261,1361,19.177075679647317
+SAS,5,Government,národná rada,202,1361,14.842027920646583
+SAS,5,Government,výbor národnej,99,1361,7.274063188831741
+SAS,5,Government,znení neskorších,136,1361,9.992652461425422
+SAS,5,Government,neskorších predpisov,136,1361,9.992652461425422
+SAS,5,Government,je to,343,1361,25.202057310800882
+SAS,5,Government,nie je,309,1361,22.703894195444526
+SAS,5,Government,by som,386,1361,28.361498897869215
+SAS,5,Government,to je,266,1361,19.544452608376194
+SAS,5,Government,na to,305,1361,22.409992652461426
+SAS,5,Government,pán minister,83,1361,6.098457016899339
+SAS,5,Government,to že,266,1361,19.544452608376194
+SAS,5,Government,že sa,188,1361,13.81337252020573
+SAS,5,Government,to čo,168,1361,12.343864805290227
+SAS,5,Government,že to,148,1361,10.874357090374724
+SAS,6,Opposition,hlasovať,124,2010,6.169154228855722
+SAS,6,Opposition,výboru,154,2010,7.661691542288557
+SAS,6,Opposition,republiky,385,2010,19.154228855721392
+SAS,6,Opposition,výbor,126,2010,6.268656716417911
+SAS,6,Opposition,gestorský,69,2010,3.4328358208955225
+SAS,6,Opposition,návrh,797,2010,39.65174129353234
+SAS,6,Opposition,slovenskej,445,2010,22.139303482587064
+SAS,6,Opposition,poslankyne,97,2010,4.825870646766169
+SAS,6,Opposition,rady,369,2010,18.35820895522388
+SAS,6,Opposition,návrhu,535,2010,26.616915422885572
+SAS,6,Opposition,to,1819,2010,90.49751243781094
+SAS,6,Opposition,ale,1547,2010,76.96517412935323
+SAS,6,Opposition,by,1469,2010,73.08457711442786
+SAS,6,Opposition,keď,1197,2010,59.55223880597015
+SAS,6,Opposition,si,1570,2010,78.1094527363184
+SAS,6,Opposition,tak,1595,2010,79.35323383084577
+SAS,6,Opposition,čo,1362,2010,67.76119402985074
+SAS,6,Opposition,ja,1422,2010,70.74626865671642
+SAS,6,Opposition,tu,1121,2010,55.77114427860697
+SAS,6,Opposition,je,1808,2010,89.95024875621891
+SAS,6,Opposition,rady slovenskej,138,2010,6.865671641791045
+SAS,6,Opposition,slovenskej republiky,367,2010,18.258706467661693
+SAS,6,Opposition,gestorský výbor,69,2010,3.4328358208955225
+SAS,6,Opposition,národnej rady,300,2010,14.925373134328359
+SAS,6,Opposition,páni poslanci,100,2010,4.975124378109452
+SAS,6,Opposition,návrh zákona,334,2010,16.616915422885572
+SAS,6,Opposition,národná rada,127,2010,6.318407960199005
+SAS,6,Opposition,výbor národnej,28,2010,1.3930348258706469
+SAS,6,Opposition,znení neskorších,74,2010,3.681592039800995
+SAS,6,Opposition,neskorších predpisov,74,2010,3.681592039800995
+SAS,6,Opposition,je to,975,2010,48.507462686567166
+SAS,6,Opposition,nie je,887,2010,44.12935323383085
+SAS,6,Opposition,by som,774,2010,38.507462686567166
+SAS,6,Opposition,to je,906,2010,45.07462686567164
+SAS,6,Opposition,na to,795,2010,39.55223880597015
+SAS,6,Opposition,pán minister,423,2010,21.044776119402986
+SAS,6,Opposition,to že,688,2010,34.22885572139303
+SAS,6,Opposition,že sa,595,2010,29.601990049751244
+SAS,6,Opposition,to čo,569,2010,28.308457711442784
+SAS,6,Opposition,že to,584,2010,29.054726368159205
+SAS,7,Opposition,hlasovať,257,3758,6.838744012772752
+SAS,7,Opposition,výboru,304,3758,8.08940926024481
+SAS,7,Opposition,republiky,787,3758,20.9419904204364
+SAS,7,Opposition,výbor,291,3758,7.743480574773816
+SAS,7,Opposition,gestorský,171,3758,4.5502927088877065
+SAS,7,Opposition,návrh,1523,3758,40.52687599787121
+SAS,7,Opposition,slovenskej,876,3758,23.3102714209686
+SAS,7,Opposition,poslankyne,247,3758,6.572645023948909
+SAS,7,Opposition,rady,873,3758,23.230441724321448
+SAS,7,Opposition,návrhu,1185,3758,31.532730175625332
+SAS,7,Opposition,to,3344,3758,88.98350186269292
+SAS,7,Opposition,ale,2778,3758,73.92229909526344
+SAS,7,Opposition,by,2713,3758,72.19265566790847
+SAS,7,Opposition,keď,2061,3758,54.843001596593936
+SAS,7,Opposition,si,2677,3758,71.23469930814262
+SAS,7,Opposition,tak,2856,3758,75.9978712080894
+SAS,7,Opposition,čo,2415,3758,64.26290580095795
+SAS,7,Opposition,ja,2302,3758,61.25598722724854
+SAS,7,Opposition,tu,2070,3758,55.082490686535394
+SAS,7,Opposition,je,3424,3758,91.11229377328367
+SAS,7,Opposition,rady slovenskej,326,3758,8.674827035657264
+SAS,7,Opposition,slovenskej republiky,742,3758,19.744544970729113
+SAS,7,Opposition,gestorský výbor,170,3758,4.523682810005322
+SAS,7,Opposition,národnej rady,749,3758,19.930814262905802
+SAS,7,Opposition,páni poslanci,176,3758,4.6833422032996275
+SAS,7,Opposition,návrh zákona,717,3758,19.079297498669504
+SAS,7,Opposition,národná rada,278,3758,7.397551889302821
+SAS,7,Opposition,výbor národnej,121,3758,3.2197977647684937
+SAS,7,Opposition,znení neskorších,153,3758,4.071314529004789
+SAS,7,Opposition,neskorších predpisov,152,3758,4.044704630122405
+SAS,7,Opposition,je to,1884,3758,50.13304949441192
+SAS,7,Opposition,nie je,1656,3758,44.06599254922831
+SAS,7,Opposition,by som,1421,3758,37.812666311868014
+SAS,7,Opposition,to je,1396,3758,37.14741883980841
+SAS,7,Opposition,na to,1459,3758,38.82384246939861
+SAS,7,Opposition,pán minister,498,3758,13.251729643427355
+SAS,7,Opposition,to že,1360,3758,36.18946248004258
+SAS,7,Opposition,že sa,1078,3758,28.685470995210217
+SAS,7,Opposition,to čo,899,3758,23.922299095263437
+SAS,7,Opposition,že to,910,3758,24.215007982969663
+SDKÚ-DS,1,Opposition,hlasovať,9,194,4.639175257731959
+SDKÚ-DS,1,Opposition,výboru,15,194,7.731958762886598
+SDKÚ-DS,1,Opposition,republiky,63,194,32.47422680412371
+SDKÚ-DS,1,Opposition,výbor,2,194,1.0309278350515463
+SDKÚ-DS,1,Opposition,gestorský,1,194,0.5154639175257731
+SDKÚ-DS,1,Opposition,návrh,65,194,33.50515463917526
+SDKÚ-DS,1,Opposition,slovenskej,77,194,39.69072164948454
+SDKÚ-DS,1,Opposition,poslankyne,11,194,5.670103092783505
+SDKÚ-DS,1,Opposition,rady,50,194,25.77319587628866
+SDKÚ-DS,1,Opposition,návrhu,38,194,19.587628865979383
+SDKÚ-DS,1,Opposition,to,130,194,67.01030927835052
+SDKÚ-DS,1,Opposition,ale,97,194,50.0
+SDKÚ-DS,1,Opposition,by,143,194,73.71134020618557
+SDKÚ-DS,1,Opposition,keď,70,194,36.08247422680412
+SDKÚ-DS,1,Opposition,si,112,194,57.7319587628866
+SDKÚ-DS,1,Opposition,tak,80,194,41.23711340206186
+SDKÚ-DS,1,Opposition,čo,78,194,40.20618556701031
+SDKÚ-DS,1,Opposition,ja,53,194,27.31958762886598
+SDKÚ-DS,1,Opposition,tu,70,194,36.08247422680412
+SDKÚ-DS,1,Opposition,je,152,194,78.35051546391753
+SDKÚ-DS,1,Opposition,rady slovenskej,25,194,12.88659793814433
+SDKÚ-DS,1,Opposition,slovenskej republiky,63,194,32.47422680412371
+SDKÚ-DS,1,Opposition,gestorský výbor,1,194,0.5154639175257731
+SDKÚ-DS,1,Opposition,národnej rady,39,194,20.103092783505154
+SDKÚ-DS,1,Opposition,páni poslanci,6,194,3.0927835051546393
+SDKÚ-DS,1,Opposition,návrh zákona,10,194,5.154639175257732
+SDKÚ-DS,1,Opposition,národná rada,13,194,6.701030927835052
+SDKÚ-DS,1,Opposition,výbor národnej,0,194,0.0
+SDKÚ-DS,1,Opposition,znení neskorších,0,194,0.0
+SDKÚ-DS,1,Opposition,neskorších predpisov,0,194,0.0
+SDKÚ-DS,1,Opposition,je to,57,194,29.38144329896907
+SDKÚ-DS,1,Opposition,nie je,68,194,35.05154639175258
+SDKÚ-DS,1,Opposition,by som,115,194,59.27835051546392
+SDKÚ-DS,1,Opposition,to je,61,194,31.443298969072163
+SDKÚ-DS,1,Opposition,na to,52,194,26.804123711340207
+SDKÚ-DS,1,Opposition,pán minister,14,194,7.216494845360825
+SDKÚ-DS,1,Opposition,to že,36,194,18.556701030927837
+SDKÚ-DS,1,Opposition,že sa,32,194,16.49484536082474
+SDKÚ-DS,1,Opposition,to čo,31,194,15.97938144329897
+SDKÚ-DS,1,Opposition,že to,25,194,12.88659793814433
+SDKÚ-DS,2,Opposition,hlasovať,0,8,0.0
+SDKÚ-DS,2,Opposition,výboru,2,8,25.0
+SDKÚ-DS,2,Opposition,republiky,0,8,0.0
+SDKÚ-DS,2,Opposition,výbor,1,8,12.5
+SDKÚ-DS,2,Opposition,gestorský,0,8,0.0
+SDKÚ-DS,2,Opposition,návrh,3,8,37.5
+SDKÚ-DS,2,Opposition,slovenskej,1,8,12.5
+SDKÚ-DS,2,Opposition,poslankyne,1,8,12.5
+SDKÚ-DS,2,Opposition,rady,1,8,12.5
+SDKÚ-DS,2,Opposition,návrhu,2,8,25.0
+SDKÚ-DS,2,Opposition,to,7,8,87.5
+SDKÚ-DS,2,Opposition,ale,3,8,37.5
+SDKÚ-DS,2,Opposition,by,3,8,37.5
+SDKÚ-DS,2,Opposition,keď,2,8,25.0
+SDKÚ-DS,2,Opposition,si,3,8,37.5
+SDKÚ-DS,2,Opposition,tak,4,8,50.0
+SDKÚ-DS,2,Opposition,čo,6,8,75.0
+SDKÚ-DS,2,Opposition,ja,0,8,0.0
+SDKÚ-DS,2,Opposition,tu,1,8,12.5
+SDKÚ-DS,2,Opposition,je,3,8,37.5
+SDKÚ-DS,2,Opposition,rady slovenskej,0,8,0.0
+SDKÚ-DS,2,Opposition,slovenskej republiky,0,8,0.0
+SDKÚ-DS,2,Opposition,gestorský výbor,0,8,0.0
+SDKÚ-DS,2,Opposition,národnej rady,1,8,12.5
+SDKÚ-DS,2,Opposition,páni poslanci,2,8,25.0
+SDKÚ-DS,2,Opposition,návrh zákona,0,8,0.0
+SDKÚ-DS,2,Opposition,národná rada,0,8,0.0
+SDKÚ-DS,2,Opposition,výbor národnej,0,8,0.0
+SDKÚ-DS,2,Opposition,znení neskorších,0,8,0.0
+SDKÚ-DS,2,Opposition,neskorších predpisov,0,8,0.0
+SDKÚ-DS,2,Opposition,je to,0,8,0.0
+SDKÚ-DS,2,Opposition,nie je,3,8,37.5
+SDKÚ-DS,2,Opposition,by som,2,8,25.0
+SDKÚ-DS,2,Opposition,to je,0,8,0.0
+SDKÚ-DS,2,Opposition,na to,3,8,37.5
+SDKÚ-DS,2,Opposition,pán minister,0,8,0.0
+SDKÚ-DS,2,Opposition,to že,2,8,25.0
+SDKÚ-DS,2,Opposition,že sa,0,8,0.0
+SDKÚ-DS,2,Opposition,to čo,4,8,50.0
+SDKÚ-DS,2,Opposition,že to,0,8,0.0
+SDKÚ-DS,3,Government,hlasovať,847,2734,30.980248719824434
+SDKÚ-DS,3,Government,výboru,689,2734,25.201170446232627
+SDKÚ-DS,3,Government,republiky,1006,2734,36.79590343818581
+SDKÚ-DS,3,Government,výbor,571,2734,20.885149963423554
+SDKÚ-DS,3,Government,gestorský,459,2734,16.788588149231895
+SDKÚ-DS,3,Government,návrh,1490,2734,54.498902706656914
+SDKÚ-DS,3,Government,slovenskej,1073,2734,39.246525237746894
+SDKÚ-DS,3,Government,poslankyne,566,2734,20.702267739575714
+SDKÚ-DS,3,Government,rady,915,2734,33.46744696415509
+SDKÚ-DS,3,Government,návrhu,1065,2734,38.95391367959034
+SDKÚ-DS,3,Government,to,1244,2734,45.501097293343086
+SDKÚ-DS,3,Government,ale,874,2734,31.96781272860278
+SDKÚ-DS,3,Government,by,823,2734,30.10241404535479
+SDKÚ-DS,3,Government,keď,529,2734,19.348939283101682
+SDKÚ-DS,3,Government,si,814,2734,29.773226042428675
+SDKÚ-DS,3,Government,tak,834,2734,30.504754937820042
+SDKÚ-DS,3,Government,čo,668,2734,24.43306510607169
+SDKÚ-DS,3,Government,ja,624,2734,22.82370153621068
+SDKÚ-DS,3,Government,tu,458,2734,16.752011704462326
+SDKÚ-DS,3,Government,je,1511,2734,55.26700804681785
+SDKÚ-DS,3,Government,rady slovenskej,554,2734,20.263350402340894
+SDKÚ-DS,3,Government,slovenskej republiky,1002,2734,36.649597659107535
+SDKÚ-DS,3,Government,gestorský výbor,456,2734,16.67885881492319
+SDKÚ-DS,3,Government,národnej rady,833,2734,30.468178493050477
+SDKÚ-DS,3,Government,páni poslanci,509,2734,18.617410387710315
+SDKÚ-DS,3,Government,návrh zákona,734,2734,26.847110460863203
+SDKÚ-DS,3,Government,národná rada,654,2734,23.920994879297734
+SDKÚ-DS,3,Government,výbor národnej,306,2734,11.192392099487929
+SDKÚ-DS,3,Government,znení neskorších,307,2734,11.228968544257498
+SDKÚ-DS,3,Government,neskorších predpisov,304,2734,11.119239209948793
+SDKÚ-DS,3,Government,je to,473,2734,17.300658376005853
+SDKÚ-DS,3,Government,nie je,481,2734,17.5932699341624
+SDKÚ-DS,3,Government,by som,414,2734,15.142648134601316
+SDKÚ-DS,3,Government,to je,380,2734,13.899049012435992
+SDKÚ-DS,3,Government,na to,370,2734,13.533284564740308
+SDKÚ-DS,3,Government,pán minister,272,2734,9.948792977322604
+SDKÚ-DS,3,Government,to že,329,2734,12.033650329188003
+SDKÚ-DS,3,Government,že sa,282,2734,10.314557425018288
+SDKÚ-DS,3,Government,to čo,219,2734,8.01024140453548
+SDKÚ-DS,3,Government,že to,203,2734,7.425018288222385
+SDKÚ-DS,4,Opposition,hlasovať,412,2876,14.325452016689846
+SDKÚ-DS,4,Opposition,výboru,417,2876,14.499304589707927
+SDKÚ-DS,4,Opposition,republiky,736,2876,25.591098748261473
+SDKÚ-DS,4,Opposition,výbor,248,2876,8.6230876216968
+SDKÚ-DS,4,Opposition,gestorský,147,2876,5.111265646731572
+SDKÚ-DS,4,Opposition,návrh,1201,2876,41.75938803894298
+SDKÚ-DS,4,Opposition,slovenskej,812,2876,28.2336578581363
+SDKÚ-DS,4,Opposition,poslankyne,328,2876,11.404728789986091
+SDKÚ-DS,4,Opposition,rady,688,2876,23.9221140472879
+SDKÚ-DS,4,Opposition,návrhu,814,2876,28.303198887343534
+SDKÚ-DS,4,Opposition,to,2179,2876,75.76495132127955
+SDKÚ-DS,4,Opposition,ale,1779,2876,61.8567454798331
+SDKÚ-DS,4,Opposition,by,1586,2876,55.14603616133519
+SDKÚ-DS,4,Opposition,keď,1392,2876,48.400556328233655
+SDKÚ-DS,4,Opposition,si,1742,2876,60.570236439499304
+SDKÚ-DS,4,Opposition,tak,1677,2876,58.31015299026426
+SDKÚ-DS,4,Opposition,čo,1578,2876,54.86787204450626
+SDKÚ-DS,4,Opposition,ja,1565,2876,54.41585535465925
+SDKÚ-DS,4,Opposition,tu,1215,2876,42.2461752433936
+SDKÚ-DS,4,Opposition,je,2204,2876,76.63421418636996
+SDKÚ-DS,4,Opposition,rady slovenskej,252,2876,8.762169680111265
+SDKÚ-DS,4,Opposition,slovenskej republiky,701,2876,24.37413073713491
+SDKÚ-DS,4,Opposition,gestorský výbor,145,2876,5.0417246175243395
+SDKÚ-DS,4,Opposition,národnej rady,601,2876,20.897079276773297
+SDKÚ-DS,4,Opposition,páni poslanci,209,2876,7.267037552155772
+SDKÚ-DS,4,Opposition,návrh zákona,542,2876,18.845618915159946
+SDKÚ-DS,4,Opposition,národná rada,341,2876,11.856745479833101
+SDKÚ-DS,4,Opposition,výbor národnej,105,2876,3.650904033379694
+SDKÚ-DS,4,Opposition,znení neskorších,127,2876,4.415855354659249
+SDKÚ-DS,4,Opposition,neskorších predpisov,126,2876,4.381084840055633
+SDKÚ-DS,4,Opposition,je to,1122,2876,39.012517385257304
+SDKÚ-DS,4,Opposition,nie je,1027,2876,35.70931849791377
+SDKÚ-DS,4,Opposition,by som,884,2876,30.737134909596662
+SDKÚ-DS,4,Opposition,to je,883,2876,30.702364394993047
+SDKÚ-DS,4,Opposition,na to,831,2876,28.894297635605007
+SDKÚ-DS,4,Opposition,pán minister,656,2876,22.809457579972182
+SDKÚ-DS,4,Opposition,to že,713,2876,24.791376912378304
+SDKÚ-DS,4,Opposition,že sa,608,2876,21.140472878998608
+SDKÚ-DS,4,Opposition,to čo,619,2876,21.522948539638385
+SDKÚ-DS,4,Opposition,že to,556,2876,19.33240611961057
+SDKÚ-DS,5,Government,hlasovať,418,1331,31.40495867768595
+SDKÚ-DS,5,Government,výboru,322,1331,24.192336589030806
+SDKÚ-DS,5,Government,republiky,453,1331,34.03456048084147
+SDKÚ-DS,5,Government,výbor,244,1331,18.332081141998497
+SDKÚ-DS,5,Government,gestorský,184,1331,13.82419233658903
+SDKÚ-DS,5,Government,návrh,649,1331,48.760330578512395
+SDKÚ-DS,5,Government,slovenskej,475,1331,35.68745304282494
+SDKÚ-DS,5,Government,poslankyne,176,1331,13.223140495867769
+SDKÚ-DS,5,Government,rady,404,1331,30.35311795642374
+SDKÚ-DS,5,Government,návrhu,440,1331,33.05785123966942
+SDKÚ-DS,5,Government,to,717,1331,53.86927122464313
+SDKÚ-DS,5,Government,ale,528,1331,39.66942148760331
+SDKÚ-DS,5,Government,by,448,1331,33.65890308039069
+SDKÚ-DS,5,Government,keď,383,1331,28.775356874530427
+SDKÚ-DS,5,Government,si,479,1331,35.987978963185576
+SDKÚ-DS,5,Government,tak,510,1331,38.317054845980465
+SDKÚ-DS,5,Government,čo,438,1331,32.907588279489104
+SDKÚ-DS,5,Government,ja,446,1331,33.508640120210366
+SDKÚ-DS,5,Government,tu,317,1331,23.816679188580014
+SDKÚ-DS,5,Government,je,779,1331,58.52742299023291
+SDKÚ-DS,5,Government,rady slovenskej,226,1331,16.979714500375657
+SDKÚ-DS,5,Government,slovenskej republiky,439,1331,32.98271975957926
+SDKÚ-DS,5,Government,gestorský výbor,178,1331,13.373403456048084
+SDKÚ-DS,5,Government,národnej rady,358,1331,26.897069872276482
+SDKÚ-DS,5,Government,páni poslanci,181,1331,13.598797896318558
+SDKÚ-DS,5,Government,návrh zákona,346,1331,25.99549211119459
+SDKÚ-DS,5,Government,národná rada,280,1331,21.036814425244177
+SDKÚ-DS,5,Government,výbor národnej,140,1331,10.518407212622089
+SDKÚ-DS,5,Government,znení neskorších,135,1331,10.1427498121713
+SDKÚ-DS,5,Government,neskorších predpisov,135,1331,10.1427498121713
+SDKÚ-DS,5,Government,je to,316,1331,23.741547708489858
+SDKÚ-DS,5,Government,nie je,285,1331,21.412471825694965
+SDKÚ-DS,5,Government,by som,221,1331,16.60405709992487
+SDKÚ-DS,5,Government,to je,255,1331,19.158527422990232
+SDKÚ-DS,5,Government,na to,249,1331,18.707738542449285
+SDKÚ-DS,5,Government,pán minister,109,1331,8.189331329827198
+SDKÚ-DS,5,Government,to že,209,1331,15.702479338842975
+SDKÚ-DS,5,Government,že sa,171,1331,12.84748309541698
+SDKÚ-DS,5,Government,to čo,151,1331,11.344853493613824
+SDKÚ-DS,5,Government,že to,151,1331,11.344853493613824
+SDKÚ-DS,6,Opposition,hlasovať,128,1732,7.390300230946882
+SDKÚ-DS,6,Opposition,výboru,172,1732,9.930715935334874
+SDKÚ-DS,6,Opposition,republiky,336,1732,19.399538106235564
+SDKÚ-DS,6,Opposition,výbor,152,1732,8.775981524249422
+SDKÚ-DS,6,Opposition,gestorský,74,1732,4.272517321016166
+SDKÚ-DS,6,Opposition,návrh,681,1732,39.31870669745958
+SDKÚ-DS,6,Opposition,slovenskej,415,1732,23.960739030023095
+SDKÚ-DS,6,Opposition,poslankyne,89,1732,5.138568129330254
+SDKÚ-DS,6,Opposition,rady,420,1732,24.249422632794456
+SDKÚ-DS,6,Opposition,návrhu,501,1732,28.926096997690532
+SDKÚ-DS,6,Opposition,to,1563,1732,90.24249422632795
+SDKÚ-DS,6,Opposition,ale,1372,1732,79.21478060046189
+SDKÚ-DS,6,Opposition,by,1173,1732,67.72517321016166
+SDKÚ-DS,6,Opposition,keď,1128,1732,65.1270207852194
+SDKÚ-DS,6,Opposition,si,1223,1732,70.61200923787528
+SDKÚ-DS,6,Opposition,tak,1313,1732,75.80831408775981
+SDKÚ-DS,6,Opposition,čo,1174,1732,67.78290993071593
+SDKÚ-DS,6,Opposition,ja,1110,1732,64.08775981524249
+SDKÚ-DS,6,Opposition,tu,1007,1732,58.14087759815242
+SDKÚ-DS,6,Opposition,je,1585,1732,91.51270207852194
+SDKÚ-DS,6,Opposition,rady slovenskej,96,1732,5.542725173210162
+SDKÚ-DS,6,Opposition,slovenskej republiky,316,1732,18.244803695150114
+SDKÚ-DS,6,Opposition,gestorský výbor,72,1732,4.157043879907621
+SDKÚ-DS,6,Opposition,národnej rady,355,1732,20.496535796766743
+SDKÚ-DS,6,Opposition,páni poslanci,67,1732,3.868360277136259
+SDKÚ-DS,6,Opposition,návrh zákona,358,1732,20.669745958429562
+SDKÚ-DS,6,Opposition,národná rada,148,1732,8.545034642032332
+SDKÚ-DS,6,Opposition,výbor národnej,60,1732,3.464203233256351
+SDKÚ-DS,6,Opposition,znení neskorších,66,1732,3.810623556581986
+SDKÚ-DS,6,Opposition,neskorších predpisov,66,1732,3.810623556581986
+SDKÚ-DS,6,Opposition,je to,960,1732,55.42725173210162
+SDKÚ-DS,6,Opposition,nie je,817,1732,47.17090069284065
+SDKÚ-DS,6,Opposition,by som,653,1732,37.70207852193995
+SDKÚ-DS,6,Opposition,to je,870,1732,50.23094688221709
+SDKÚ-DS,6,Opposition,na to,757,1732,43.7066974595843
+SDKÚ-DS,6,Opposition,pán minister,468,1732,27.02078521939954
+SDKÚ-DS,6,Opposition,to že,650,1732,37.52886836027714
+SDKÚ-DS,6,Opposition,že sa,539,1732,31.120092378752886
+SDKÚ-DS,6,Opposition,to čo,578,1732,33.37182448036952
+SDKÚ-DS,6,Opposition,že to,579,1732,33.429561200923786
+SDKÚ-DS,7,Opposition,hlasovať,1,20,5.0
+SDKÚ-DS,7,Opposition,výboru,6,20,30.0
+SDKÚ-DS,7,Opposition,republiky,13,20,65.0
+SDKÚ-DS,7,Opposition,výbor,3,20,15.0
+SDKÚ-DS,7,Opposition,gestorský,0,20,0.0
+SDKÚ-DS,7,Opposition,návrh,5,20,25.0
+SDKÚ-DS,7,Opposition,slovenskej,12,20,60.0
+SDKÚ-DS,7,Opposition,poslankyne,14,20,70.0
+SDKÚ-DS,7,Opposition,rady,9,20,45.0
+SDKÚ-DS,7,Opposition,návrhu,5,20,25.0
+SDKÚ-DS,7,Opposition,to,20,20,100.0
+SDKÚ-DS,7,Opposition,ale,18,20,90.0
+SDKÚ-DS,7,Opposition,by,17,20,85.0
+SDKÚ-DS,7,Opposition,keď,13,20,65.0
+SDKÚ-DS,7,Opposition,si,17,20,85.0
+SDKÚ-DS,7,Opposition,tak,15,20,75.0
+SDKÚ-DS,7,Opposition,čo,19,20,95.0
+SDKÚ-DS,7,Opposition,ja,11,20,55.0
+SDKÚ-DS,7,Opposition,tu,13,20,65.0
+SDKÚ-DS,7,Opposition,je,18,20,90.0
+SDKÚ-DS,7,Opposition,rady slovenskej,4,20,20.0
+SDKÚ-DS,7,Opposition,slovenskej republiky,12,20,60.0
+SDKÚ-DS,7,Opposition,gestorský výbor,0,20,0.0
+SDKÚ-DS,7,Opposition,národnej rady,9,20,45.0
+SDKÚ-DS,7,Opposition,páni poslanci,12,20,60.0
+SDKÚ-DS,7,Opposition,návrh zákona,0,20,0.0
+SDKÚ-DS,7,Opposition,národná rada,5,20,25.0
+SDKÚ-DS,7,Opposition,výbor národnej,0,20,0.0
+SDKÚ-DS,7,Opposition,znení neskorších,1,20,5.0
+SDKÚ-DS,7,Opposition,neskorších predpisov,1,20,5.0
+SDKÚ-DS,7,Opposition,je to,13,20,65.0
+SDKÚ-DS,7,Opposition,nie je,11,20,55.0
+SDKÚ-DS,7,Opposition,by som,13,20,65.0
+SDKÚ-DS,7,Opposition,to je,12,20,60.0
+SDKÚ-DS,7,Opposition,na to,12,20,60.0
+SDKÚ-DS,7,Opposition,pán minister,3,20,15.0
+SDKÚ-DS,7,Opposition,to že,9,20,45.0
+SDKÚ-DS,7,Opposition,že sa,7,20,35.0
+SDKÚ-DS,7,Opposition,to čo,6,20,30.0
+SDKÚ-DS,7,Opposition,že to,6,20,30.0
+SDĽ,2,Government,hlasovať,595,2953,20.149001015916017
+SDĽ,2,Government,výboru,727,2953,24.619031493396545
+SDĽ,2,Government,republiky,1492,2953,50.52488994243143
+SDĽ,2,Government,výbor,563,2953,19.065357263799527
+SDĽ,2,Government,gestorský,400,2953,13.545546901456147
+SDĽ,2,Government,návrh,1642,2953,55.60447003047748
+SDĽ,2,Government,slovenskej,1565,2953,52.99695225194717
+SDĽ,2,Government,poslankyne,520,2953,17.609210971892992
+SDĽ,2,Government,rady,1165,2953,39.45140535049103
+SDĽ,2,Government,návrhu,1263,2953,42.77006434134778
+SDĽ,2,Government,to,1771,2953,59.97290890619709
+SDĽ,2,Government,ale,1160,2953,39.28208601422283
+SDĽ,2,Government,by,1251,2953,42.3636979343041
+SDĽ,2,Government,keď,714,2953,24.17880121909922
+SDĽ,2,Government,si,1194,2953,40.43345750084659
+SDĽ,2,Government,tak,1061,2953,35.92956315611243
+SDĽ,2,Government,čo,882,2953,29.8679309177108
+SDĽ,2,Government,ja,769,2953,26.04131391804944
+SDĽ,2,Government,tu,677,2953,22.925838130714528
+SDĽ,2,Government,je,1900,2953,64.3413477819167
+SDĽ,2,Government,rady slovenskej,798,2953,27.02336606840501
+SDĽ,2,Government,slovenskej republiky,1466,2953,49.644429393836774
+SDĽ,2,Government,gestorský výbor,388,2953,13.139180494412463
+SDĽ,2,Government,národnej rady,1096,2953,37.11479850998984
+SDĽ,2,Government,páni poslanci,429,2953,14.527599051811716
+SDĽ,2,Government,návrh zákona,729,2953,24.686759227903828
+SDĽ,2,Government,národná rada,643,2953,21.774466644090754
+SDĽ,2,Government,výbor národnej,265,2953,8.973924822214697
+SDĽ,2,Government,znení neskorších,344,2953,11.649170335252286
+SDĽ,2,Government,neskorších predpisov,338,2953,11.445987131730444
+SDĽ,2,Government,je to,658,2953,22.28242465289536
+SDĽ,2,Government,nie je,641,2953,21.706738909583475
+SDĽ,2,Government,by som,679,2953,22.993565865221807
+SDĽ,2,Government,to je,449,2953,15.204876396884524
+SDĽ,2,Government,na to,569,2953,19.26854046732137
+SDĽ,2,Government,pán minister,319,2953,10.802573653911276
+SDĽ,2,Government,to že,474,2953,16.051473078225534
+SDĽ,2,Government,že sa,406,2953,13.748730104977989
+SDĽ,2,Government,to čo,272,2953,9.21097189299018
+SDĽ,2,Government,že to,271,2953,9.177108025736539
+SDĽ,2,Opposition,hlasovať,1,8,12.5
+SDĽ,2,Opposition,výboru,4,8,50.0
+SDĽ,2,Opposition,republiky,1,8,12.5
+SDĽ,2,Opposition,výbor,2,8,25.0
+SDĽ,2,Opposition,gestorský,0,8,0.0
+SDĽ,2,Opposition,návrh,3,8,37.5
+SDĽ,2,Opposition,slovenskej,1,8,12.5
+SDĽ,2,Opposition,poslankyne,2,8,25.0
+SDĽ,2,Opposition,rady,4,8,50.0
+SDĽ,2,Opposition,návrhu,0,8,0.0
+SDĽ,2,Opposition,to,7,8,87.5
+SDĽ,2,Opposition,ale,3,8,37.5
+SDĽ,2,Opposition,by,4,8,50.0
+SDĽ,2,Opposition,keď,1,8,12.5
+SDĽ,2,Opposition,si,3,8,37.5
+SDĽ,2,Opposition,tak,2,8,25.0
+SDĽ,2,Opposition,čo,2,8,25.0
+SDĽ,2,Opposition,ja,1,8,12.5
+SDĽ,2,Opposition,tu,1,8,12.5
+SDĽ,2,Opposition,je,6,8,75.0
+SDĽ,2,Opposition,rady slovenskej,1,8,12.5
+SDĽ,2,Opposition,slovenskej republiky,1,8,12.5
+SDĽ,2,Opposition,gestorský výbor,0,8,0.0
+SDĽ,2,Opposition,národnej rady,4,8,50.0
+SDĽ,2,Opposition,páni poslanci,1,8,12.5
+SDĽ,2,Opposition,návrh zákona,0,8,0.0
+SDĽ,2,Opposition,národná rada,2,8,25.0
+SDĽ,2,Opposition,výbor národnej,1,8,12.5
+SDĽ,2,Opposition,znení neskorších,1,8,12.5
+SDĽ,2,Opposition,neskorších predpisov,1,8,12.5
+SDĽ,2,Opposition,je to,2,8,25.0
+SDĽ,2,Opposition,nie je,1,8,12.5
+SDĽ,2,Opposition,by som,1,8,12.5
+SDĽ,2,Opposition,to je,0,8,0.0
+SDĽ,2,Opposition,na to,2,8,25.0
+SDĽ,2,Opposition,pán minister,0,8,0.0
+SDĽ,2,Opposition,to že,1,8,12.5
+SDĽ,2,Opposition,že sa,3,8,37.5
+SDĽ,2,Opposition,to čo,1,8,12.5
+SDĽ,2,Opposition,že to,1,8,12.5
+SDĽ,3,Government,hlasovať,2,9,22.22222222222222
+SDĽ,3,Government,výboru,3,9,33.333333333333336
+SDĽ,3,Government,republiky,4,9,44.44444444444444
+SDĽ,3,Government,výbor,0,9,0.0
+SDĽ,3,Government,gestorský,0,9,0.0
+SDĽ,3,Government,návrh,1,9,11.11111111111111
+SDĽ,3,Government,slovenskej,4,9,44.44444444444444
+SDĽ,3,Government,poslankyne,9,9,100.0
+SDĽ,3,Government,rady,6,9,66.66666666666667
+SDĽ,3,Government,návrhu,0,9,0.0
+SDĽ,3,Government,to,2,9,22.22222222222222
+SDĽ,3,Government,ale,2,9,22.22222222222222
+SDĽ,3,Government,by,2,9,22.22222222222222
+SDĽ,3,Government,keď,1,9,11.11111111111111
+SDĽ,3,Government,si,2,9,22.22222222222222
+SDĽ,3,Government,tak,2,9,22.22222222222222
+SDĽ,3,Government,čo,0,9,0.0
+SDĽ,3,Government,ja,1,9,11.11111111111111
+SDĽ,3,Government,tu,0,9,0.0
+SDĽ,3,Government,je,4,9,44.44444444444444
+SDĽ,3,Government,rady slovenskej,4,9,44.44444444444444
+SDĽ,3,Government,slovenskej republiky,4,9,44.44444444444444
+SDĽ,3,Government,gestorský výbor,0,9,0.0
+SDĽ,3,Government,národnej rady,6,9,66.66666666666667
+SDĽ,3,Government,páni poslanci,8,9,88.88888888888889
+SDĽ,3,Government,návrh zákona,0,9,0.0
+SDĽ,3,Government,národná rada,4,9,44.44444444444444
+SDĽ,3,Government,výbor národnej,0,9,0.0
+SDĽ,3,Government,znení neskorších,0,9,0.0
+SDĽ,3,Government,neskorších predpisov,0,9,0.0
+SDĽ,3,Government,je to,1,9,11.11111111111111
+SDĽ,3,Government,nie je,1,9,11.11111111111111
+SDĽ,3,Government,by som,0,9,0.0
+SDĽ,3,Government,to je,0,9,0.0
+SDĽ,3,Government,na to,0,9,0.0
+SDĽ,3,Government,pán minister,0,9,0.0
+SDĽ,3,Government,to že,0,9,0.0
+SDĽ,3,Government,že sa,0,9,0.0
+SDĽ,3,Government,to čo,0,9,0.0
+SDĽ,3,Government,že to,0,9,0.0
+SIEŤ,3,Opposition,hlasovať,0,1,0.0
+SIEŤ,3,Opposition,výboru,0,1,0.0
+SIEŤ,3,Opposition,republiky,0,1,0.0
+SIEŤ,3,Opposition,výbor,0,1,0.0
+SIEŤ,3,Opposition,gestorský,0,1,0.0
+SIEŤ,3,Opposition,návrh,0,1,0.0
+SIEŤ,3,Opposition,slovenskej,0,1,0.0
+SIEŤ,3,Opposition,poslankyne,1,1,100.0
+SIEŤ,3,Opposition,rady,0,1,0.0
+SIEŤ,3,Opposition,návrhu,0,1,0.0
+SIEŤ,3,Opposition,to,1,1,100.0
+SIEŤ,3,Opposition,ale,0,1,0.0
+SIEŤ,3,Opposition,by,0,1,0.0
+SIEŤ,3,Opposition,keď,0,1,0.0
+SIEŤ,3,Opposition,si,0,1,0.0
+SIEŤ,3,Opposition,tak,0,1,0.0
+SIEŤ,3,Opposition,čo,1,1,100.0
+SIEŤ,3,Opposition,ja,0,1,0.0
+SIEŤ,3,Opposition,tu,0,1,0.0
+SIEŤ,3,Opposition,je,1,1,100.0
+SIEŤ,3,Opposition,rady slovenskej,0,1,0.0
+SIEŤ,3,Opposition,slovenskej republiky,0,1,0.0
+SIEŤ,3,Opposition,gestorský výbor,0,1,0.0
+SIEŤ,3,Opposition,národnej rady,0,1,0.0
+SIEŤ,3,Opposition,páni poslanci,1,1,100.0
+SIEŤ,3,Opposition,návrh zákona,0,1,0.0
+SIEŤ,3,Opposition,národná rada,0,1,0.0
+SIEŤ,3,Opposition,výbor národnej,0,1,0.0
+SIEŤ,3,Opposition,znení neskorších,0,1,0.0
+SIEŤ,3,Opposition,neskorších predpisov,0,1,0.0
+SIEŤ,3,Opposition,je to,0,1,0.0
+SIEŤ,3,Opposition,nie je,0,1,0.0
+SIEŤ,3,Opposition,by som,0,1,0.0
+SIEŤ,3,Opposition,to je,0,1,0.0
+SIEŤ,3,Opposition,na to,0,1,0.0
+SIEŤ,3,Opposition,pán minister,0,1,0.0
+SIEŤ,3,Opposition,to že,0,1,0.0
+SIEŤ,3,Opposition,že sa,0,1,0.0
+SIEŤ,3,Opposition,to čo,0,1,0.0
+SIEŤ,3,Opposition,že to,0,1,0.0
+SIEŤ,7,Government,hlasovať,5,33,15.151515151515152
+SIEŤ,7,Government,výboru,13,33,39.39393939393939
+SIEŤ,7,Government,republiky,10,33,30.303030303030305
+SIEŤ,7,Government,výbor,4,33,12.121212121212121
+SIEŤ,7,Government,gestorský,0,33,0.0
+SIEŤ,7,Government,návrh,16,33,48.484848484848484
+SIEŤ,7,Government,slovenskej,12,33,36.36363636363637
+SIEŤ,7,Government,poslankyne,3,33,9.090909090909092
+SIEŤ,7,Government,rady,14,33,42.42424242424242
+SIEŤ,7,Government,návrhu,9,33,27.272727272727273
+SIEŤ,7,Government,to,27,33,81.81818181818181
+SIEŤ,7,Government,ale,23,33,69.6969696969697
+SIEŤ,7,Government,by,21,33,63.63636363636363
+SIEŤ,7,Government,keď,17,33,51.515151515151516
+SIEŤ,7,Government,si,21,33,63.63636363636363
+SIEŤ,7,Government,tak,23,33,69.6969696969697
+SIEŤ,7,Government,čo,19,33,57.57575757575758
+SIEŤ,7,Government,ja,24,33,72.72727272727273
+SIEŤ,7,Government,tu,21,33,63.63636363636363
+SIEŤ,7,Government,je,29,33,87.87878787878788
+SIEŤ,7,Government,rady slovenskej,4,33,12.121212121212121
+SIEŤ,7,Government,slovenskej republiky,10,33,30.303030303030305
+SIEŤ,7,Government,gestorský výbor,0,33,0.0
+SIEŤ,7,Government,národnej rady,11,33,33.333333333333336
+SIEŤ,7,Government,páni poslanci,2,33,6.0606060606060606
+SIEŤ,7,Government,návrh zákona,5,33,15.151515151515152
+SIEŤ,7,Government,národná rada,2,33,6.0606060606060606
+SIEŤ,7,Government,výbor národnej,0,33,0.0
+SIEŤ,7,Government,znení neskorších,1,33,3.0303030303030303
+SIEŤ,7,Government,neskorších predpisov,1,33,3.0303030303030303
+SIEŤ,7,Government,je to,11,33,33.333333333333336
+SIEŤ,7,Government,nie je,16,33,48.484848484848484
+SIEŤ,7,Government,by som,15,33,45.45454545454545
+SIEŤ,7,Government,to je,13,33,39.39393939393939
+SIEŤ,7,Government,na to,12,33,36.36363636363637
+SIEŤ,7,Government,pán minister,6,33,18.181818181818183
+SIEŤ,7,Government,to že,13,33,39.39393939393939
+SIEŤ,7,Government,že sa,11,33,33.333333333333336
+SIEŤ,7,Government,to čo,9,33,27.272727272727273
+SIEŤ,7,Government,že to,12,33,36.36363636363637
+SMER-SD,3,Opposition,hlasovať,368,1924,19.126819126819125
+SMER-SD,3,Opposition,výboru,324,1924,16.83991683991684
+SMER-SD,3,Opposition,republiky,765,1924,39.76091476091476
+SMER-SD,3,Opposition,výbor,250,1924,12.993762993762994
+SMER-SD,3,Opposition,gestorský,167,1924,8.67983367983368
+SMER-SD,3,Opposition,návrh,931,1924,48.38877338877339
+SMER-SD,3,Opposition,slovenskej,832,1924,43.24324324324324
+SMER-SD,3,Opposition,poslankyne,234,1924,12.162162162162161
+SMER-SD,3,Opposition,rady,616,1924,32.016632016632016
+SMER-SD,3,Opposition,návrhu,679,1924,35.29106029106029
+SMER-SD,3,Opposition,to,1280,1924,66.52806652806653
+SMER-SD,3,Opposition,ale,941,1924,48.90852390852391
+SMER-SD,3,Opposition,by,1033,1924,53.69022869022869
+SMER-SD,3,Opposition,keď,709,1924,36.85031185031185
+SMER-SD,3,Opposition,si,976,1924,50.727650727650726
+SMER-SD,3,Opposition,tak,921,1924,47.86902286902287
+SMER-SD,3,Opposition,čo,840,1924,43.65904365904366
+SMER-SD,3,Opposition,ja,788,1924,40.95634095634096
+SMER-SD,3,Opposition,tu,641,1924,33.316008316008315
+SMER-SD,3,Opposition,je,1319,1924,68.55509355509355
+SMER-SD,3,Opposition,rady slovenskej,387,1924,20.114345114345113
+SMER-SD,3,Opposition,slovenskej republiky,741,1924,38.513513513513516
+SMER-SD,3,Opposition,gestorský výbor,163,1924,8.471933471933472
+SMER-SD,3,Opposition,národnej rady,559,1924,29.054054054054053
+SMER-SD,3,Opposition,páni poslanci,195,1924,10.135135135135135
+SMER-SD,3,Opposition,návrh zákona,428,1924,22.245322245322246
+SMER-SD,3,Opposition,národná rada,401,1924,20.841995841995843
+SMER-SD,3,Opposition,výbor národnej,146,1924,7.588357588357589
+SMER-SD,3,Opposition,znení neskorších,156,1924,8.108108108108109
+SMER-SD,3,Opposition,neskorších predpisov,154,1924,8.004158004158004
+SMER-SD,3,Opposition,je to,643,1924,33.41995841995842
+SMER-SD,3,Opposition,nie je,626,1924,32.53638253638254
+SMER-SD,3,Opposition,by som,668,1924,34.71933471933472
+SMER-SD,3,Opposition,to je,450,1924,23.388773388773387
+SMER-SD,3,Opposition,na to,506,1924,26.2993762993763
+SMER-SD,3,Opposition,pán minister,584,1924,30.353430353430355
+SMER-SD,3,Opposition,to že,421,1924,21.881496881496883
+SMER-SD,3,Opposition,že sa,377,1924,19.594594594594593
+SMER-SD,3,Opposition,to čo,298,1924,15.488565488565488
+SMER-SD,3,Opposition,že to,282,1924,14.656964656964657
+SMER-SD,4,Government,hlasovať,1832,5788,31.651693158258468
+SMER-SD,4,Government,výboru,1478,5788,25.535590877677954
+SMER-SD,4,Government,republiky,2253,5788,38.92536281962681
+SMER-SD,4,Government,výbor,990,5788,17.10435383552177
+SMER-SD,4,Government,gestorský,788,5788,13.614374568071872
+SMER-SD,4,Government,návrh,2860,5788,49.41257774706289
+SMER-SD,4,Government,slovenskej,2370,5788,40.94678645473393
+SMER-SD,4,Government,poslankyne,1160,5788,20.041465100207326
+SMER-SD,4,Government,rady,1863,5788,32.18728403593642
+SMER-SD,4,Government,návrhu,2296,5788,39.668279198341395
+SMER-SD,4,Government,to,2735,5788,47.252937111264686
+SMER-SD,4,Government,ale,1763,5788,30.459571527297857
+SMER-SD,4,Government,by,1674,5788,28.921907394609537
+SMER-SD,4,Government,keď,1165,5788,20.127850725639252
+SMER-SD,4,Government,si,2030,5788,35.07256392536282
+SMER-SD,4,Government,tak,1758,5788,30.37318590186593
+SMER-SD,4,Government,čo,1518,5788,26.226675881133378
+SMER-SD,4,Government,ja,1705,5788,29.45749827228749
+SMER-SD,4,Government,tu,1195,5788,20.646164478230823
+SMER-SD,4,Government,je,3074,5788,53.109882515549415
+SMER-SD,4,Government,rady slovenskej,1382,5788,23.876986869384936
+SMER-SD,4,Government,slovenskej republiky,2208,5788,38.14789219073946
+SMER-SD,4,Government,gestorský výbor,783,5788,13.527988942639945
+SMER-SD,4,Government,národnej rady,1687,5788,29.14651002073255
+SMER-SD,4,Government,páni poslanci,995,5788,17.190739460953697
+SMER-SD,4,Government,návrh zákona,1642,5788,28.369039391845195
+SMER-SD,4,Government,národná rada,1131,5788,19.540428472702143
+SMER-SD,4,Government,výbor národnej,704,5788,12.16309606081548
+SMER-SD,4,Government,znení neskorších,892,5788,15.411195577055977
+SMER-SD,4,Government,neskorších predpisov,887,5788,15.324809951624049
+SMER-SD,4,Government,je to,1252,5788,21.630960608154805
+SMER-SD,4,Government,nie je,1068,5788,18.451969592259847
+SMER-SD,4,Government,by som,953,5788,16.465100207325502
+SMER-SD,4,Government,to je,785,5788,13.562543192812717
+SMER-SD,4,Government,na to,883,5788,15.255701451278508
+SMER-SD,4,Government,pán minister,455,5788,7.86109191430546
+SMER-SD,4,Government,to že,673,5788,11.627505183137526
+SMER-SD,4,Government,že sa,558,5788,9.64063579820318
+SMER-SD,4,Government,to čo,467,5788,8.068417415342086
+SMER-SD,4,Government,že to,404,5788,6.979958534899793
+SMER-SD,5,Opposition,hlasovať,247,2218,11.136158701532912
+SMER-SD,5,Opposition,výboru,271,2218,12.218214607754733
+SMER-SD,5,Opposition,republiky,603,2218,27.186654643823264
+SMER-SD,5,Opposition,výbor,180,2218,8.115419296663662
+SMER-SD,5,Opposition,gestorský,82,2218,3.69702434625789
+SMER-SD,5,Opposition,návrh,791,2218,35.66275924256087
+SMER-SD,5,Opposition,slovenskej,643,2218,28.990081154192968
+SMER-SD,5,Opposition,poslankyne,216,2218,9.738503155996392
+SMER-SD,5,Opposition,rady,517,2218,23.309287646528404
+SMER-SD,5,Opposition,návrhu,591,2218,26.645626690712355
+SMER-SD,5,Opposition,to,1806,2218,81.42470694319206
+SMER-SD,5,Opposition,ale,1371,2218,61.81244364292155
+SMER-SD,5,Opposition,by,1214,2218,54.73399458972047
+SMER-SD,5,Opposition,keď,1049,2218,47.294860234445444
+SMER-SD,5,Opposition,si,1429,2218,64.42741208295762
+SMER-SD,5,Opposition,tak,1315,2218,59.28764652840397
+SMER-SD,5,Opposition,čo,1295,2218,58.385933273219116
+SMER-SD,5,Opposition,ja,1327,2218,59.82867448151488
+SMER-SD,5,Opposition,tu,1081,2218,48.73760144274121
+SMER-SD,5,Opposition,je,1785,2218,80.47790802524797
+SMER-SD,5,Opposition,rady slovenskej,229,2218,10.324616771866546
+SMER-SD,5,Opposition,slovenskej republiky,574,2218,25.87917042380523
+SMER-SD,5,Opposition,gestorský výbor,81,2218,3.6519386834986474
+SMER-SD,5,Opposition,národnej rady,449,2218,20.24346257889991
+SMER-SD,5,Opposition,páni poslanci,218,2218,9.828674481514879
+SMER-SD,5,Opposition,návrh zákona,334,2218,15.058611361587015
+SMER-SD,5,Opposition,národná rada,213,2218,9.603246167718666
+SMER-SD,5,Opposition,výbor národnej,71,2218,3.201082055906222
+SMER-SD,5,Opposition,znení neskorších,107,2218,4.824165915238954
+SMER-SD,5,Opposition,neskorších predpisov,106,2218,4.779080252479711
+SMER-SD,5,Opposition,je to,870,2218,39.224526600541026
+SMER-SD,5,Opposition,nie je,765,2218,34.49053201082056
+SMER-SD,5,Opposition,by som,711,2218,32.05590622182146
+SMER-SD,5,Opposition,to je,699,2218,31.51487826871055
+SMER-SD,5,Opposition,na to,702,2218,31.65013525698828
+SMER-SD,5,Opposition,pán minister,508,2218,22.90351668169522
+SMER-SD,5,Opposition,to že,605,2218,27.27682596934175
+SMER-SD,5,Opposition,že sa,465,2218,20.96483318304779
+SMER-SD,5,Opposition,to čo,518,2218,23.354373309287645
+SMER-SD,5,Opposition,že to,404,2218,18.214607754733994
+SMER-SD,6,Government,hlasovať,597,5590,10.679785330948121
+SMER-SD,6,Government,výboru,1039,5590,18.586762075134168
+SMER-SD,6,Government,republiky,1775,5590,31.753130590339893
+SMER-SD,6,Government,výbor,985,5590,17.620751341681576
+SMER-SD,6,Government,gestorský,745,5590,13.32737030411449
+SMER-SD,6,Government,návrh,2239,5590,40.05366726296959
+SMER-SD,6,Government,slovenskej,1909,5590,34.150268336314845
+SMER-SD,6,Government,poslankyne,803,5590,14.364937388193201
+SMER-SD,6,Government,rady,1777,5590,31.788908765652952
+SMER-SD,6,Government,návrhu,1810,5590,32.379248658318424
+SMER-SD,6,Government,to,3976,5590,71.12701252236135
+SMER-SD,6,Government,ale,3052,5590,54.597495527728086
+SMER-SD,6,Government,by,2684,5590,48.014311270125226
+SMER-SD,6,Government,keď,2249,5590,40.23255813953488
+SMER-SD,6,Government,si,3140,5590,56.17173524150268
+SMER-SD,6,Government,tak,3025,5590,54.11449016100179
+SMER-SD,6,Government,čo,2798,5590,50.05366726296959
+SMER-SD,6,Government,ja,2729,5590,48.819320214669055
+SMER-SD,6,Government,tu,2359,5590,42.200357781753134
+SMER-SD,6,Government,je,4401,5590,78.72987477638641
+SMER-SD,6,Government,rady slovenskej,1020,5590,18.246869409660107
+SMER-SD,6,Government,slovenskej republiky,1736,5590,31.05545617173524
+SMER-SD,6,Government,gestorský výbor,738,5590,13.202146690518784
+SMER-SD,6,Government,národnej rady,1561,5590,27.924865831842578
+SMER-SD,6,Government,páni poslanci,772,5590,13.810375670840788
+SMER-SD,6,Government,návrh zákona,1247,5590,22.307692307692307
+SMER-SD,6,Government,národná rada,810,5590,14.490161001788909
+SMER-SD,6,Government,výbor národnej,621,5590,11.10912343470483
+SMER-SD,6,Government,znení neskorších,667,5590,11.932021466905187
+SMER-SD,6,Government,neskorších predpisov,665,5590,11.896243291592128
+SMER-SD,6,Government,je to,1977,5590,35.36672629695885
+SMER-SD,6,Government,nie je,1612,5590,28.837209302325583
+SMER-SD,6,Government,by som,1398,5590,25.008944543828264
+SMER-SD,6,Government,to je,1576,5590,28.19320214669052
+SMER-SD,6,Government,na to,1493,5590,26.70840787119857
+SMER-SD,6,Government,pán minister,840,5590,15.026833631484795
+SMER-SD,6,Government,to že,1249,5590,22.343470483005365
+SMER-SD,6,Government,že sa,910,5590,16.27906976744186
+SMER-SD,6,Government,to čo,974,5590,17.42397137745975
+SMER-SD,6,Government,že to,884,5590,15.813953488372093
+SMER-SD,7,Government,hlasovať,211,2398,8.798999165971644
+SMER-SD,7,Government,výboru,525,2398,21.89324437030859
+SMER-SD,7,Government,republiky,932,2398,38.86572143452877
+SMER-SD,7,Government,výbor,555,2398,23.144286905754797
+SMER-SD,7,Government,gestorský,411,2398,17.139282735613012
+SMER-SD,7,Government,návrh,1035,2398,43.16096747289408
+SMER-SD,7,Government,slovenskej,971,2398,40.492076730608844
+SMER-SD,7,Government,poslankyne,455,2398,18.97414512093411
+SMER-SD,7,Government,rady,935,2398,38.99082568807339
+SMER-SD,7,Government,návrhu,845,2398,35.23769808173478
+SMER-SD,7,Government,to,1619,2398,67.51459549624687
+SMER-SD,7,Government,ale,1232,2398,51.37614678899082
+SMER-SD,7,Government,by,1115,2398,46.497080900750625
+SMER-SD,7,Government,keď,853,2398,35.571309424520436
+SMER-SD,7,Government,si,1252,2398,52.21017514595496
+SMER-SD,7,Government,tak,1254,2398,52.293577981651374
+SMER-SD,7,Government,čo,1105,2398,46.080066722268555
+SMER-SD,7,Government,ja,1071,2398,44.66221851542952
+SMER-SD,7,Government,tu,904,2398,37.69808173477898
+SMER-SD,7,Government,je,1836,2398,76.56380316930776
+SMER-SD,7,Government,rady slovenskej,517,2398,21.559633027522935
+SMER-SD,7,Government,slovenskej republiky,905,2398,37.73978315262719
+SMER-SD,7,Government,gestorský výbor,404,2398,16.847372810675562
+SMER-SD,7,Government,národnej rady,827,2398,34.487072560467055
+SMER-SD,7,Government,páni poslanci,459,2398,19.14095079232694
+SMER-SD,7,Government,návrh zákona,606,2398,25.271059216013345
+SMER-SD,7,Government,národná rada,415,2398,17.306088407005838
+SMER-SD,7,Government,výbor národnej,333,2398,13.886572143452877
+SMER-SD,7,Government,znení neskorších,266,2398,11.09257714762302
+SMER-SD,7,Government,neskorších predpisov,266,2398,11.09257714762302
+SMER-SD,7,Government,je to,787,2398,32.81901584653878
+SMER-SD,7,Government,nie je,651,2398,27.147623019182653
+SMER-SD,7,Government,by som,611,2398,25.47956630525438
+SMER-SD,7,Government,to je,662,2398,27.60633861551293
+SMER-SD,7,Government,na to,548,2398,22.852376980817347
+SMER-SD,7,Government,pán minister,278,2398,11.592994161801501
+SMER-SD,7,Government,to že,445,2398,18.557130942452044
+SMER-SD,7,Government,že sa,407,2398,16.972477064220183
+SMER-SD,7,Government,to čo,340,2398,14.178482068390325
+SMER-SD,7,Government,že to,377,2398,15.721434528773978
+SMK,2,Government,hlasovať,463,1297,35.69776407093292
+SMK,2,Government,výboru,353,1297,27.216653816499615
+SMK,2,Government,republiky,602,1297,46.4148033924441
+SMK,2,Government,výbor,286,1297,22.0508866615266
+SMK,2,Government,gestorský,225,1297,17.347725520431766
+SMK,2,Government,návrh,683,1297,52.659984579799534
+SMK,2,Government,slovenskej,620,1297,47.802621434078645
+SMK,2,Government,poslankyne,253,1297,19.506553585196606
+SMK,2,Government,rady,501,1297,38.62760215882806
+SMK,2,Government,návrhu,560,1297,43.176561295296835
+SMK,2,Government,to,549,1297,42.328450269853505
+SMK,2,Government,ale,361,1297,27.833461835003856
+SMK,2,Government,by,357,1297,27.525057825751734
+SMK,2,Government,keď,201,1297,15.497301464919044
+SMK,2,Government,si,281,1297,21.66538164996145
+SMK,2,Government,tak,297,1297,22.89899768696993
+SMK,2,Government,čo,270,1297,20.81727062451812
+SMK,2,Government,ja,212,1297,16.345412490362374
+SMK,2,Government,tu,176,1297,13.569776407093292
+SMK,2,Government,je,652,1297,50.26985350809561
+SMK,2,Government,rady slovenskej,404,1297,31.14880493446415
+SMK,2,Government,slovenskej republiky,596,1297,45.95219737856592
+SMK,2,Government,gestorský výbor,224,1297,17.270624518118737
+SMK,2,Government,národnej rady,476,1297,36.700077101002314
+SMK,2,Government,páni poslanci,204,1297,15.728604471858134
+SMK,2,Government,návrh zákona,291,1297,22.43639167309175
+SMK,2,Government,národná rada,346,1297,26.676946800308404
+SMK,2,Government,výbor národnej,156,1297,12.02775636083269
+SMK,2,Government,znení neskorších,133,1297,10.254433307632999
+SMK,2,Government,neskorších predpisov,132,1297,10.17733230531997
+SMK,2,Government,je to,200,1297,15.420200462606013
+SMK,2,Government,nie je,189,1297,14.572089437162683
+SMK,2,Government,by som,213,1297,16.422513492675403
+SMK,2,Government,to je,114,1297,8.789514263685428
+SMK,2,Government,na to,160,1297,12.33616037008481
+SMK,2,Government,pán minister,125,1297,9.637625289128758
+SMK,2,Government,to že,145,1297,11.17964533538936
+SMK,2,Government,že sa,82,1297,6.322282189668465
+SMK,2,Government,to čo,50,1297,3.8550501156515034
+SMK,2,Government,že to,61,1297,4.703161141094834
+SMK,2,Opposition,hlasovať,0,1,0.0
+SMK,2,Opposition,výboru,0,1,0.0
+SMK,2,Opposition,republiky,0,1,0.0
+SMK,2,Opposition,výbor,0,1,0.0
+SMK,2,Opposition,gestorský,0,1,0.0
+SMK,2,Opposition,návrh,0,1,0.0
+SMK,2,Opposition,slovenskej,0,1,0.0
+SMK,2,Opposition,poslankyne,0,1,0.0
+SMK,2,Opposition,rady,0,1,0.0
+SMK,2,Opposition,návrhu,0,1,0.0
+SMK,2,Opposition,to,1,1,100.0
+SMK,2,Opposition,ale,0,1,0.0
+SMK,2,Opposition,by,0,1,0.0
+SMK,2,Opposition,keď,0,1,0.0
+SMK,2,Opposition,si,0,1,0.0
+SMK,2,Opposition,tak,0,1,0.0
+SMK,2,Opposition,čo,0,1,0.0
+SMK,2,Opposition,ja,0,1,0.0
+SMK,2,Opposition,tu,0,1,0.0
+SMK,2,Opposition,je,0,1,0.0
+SMK,2,Opposition,rady slovenskej,0,1,0.0
+SMK,2,Opposition,slovenskej republiky,0,1,0.0
+SMK,2,Opposition,gestorský výbor,0,1,0.0
+SMK,2,Opposition,národnej rady,0,1,0.0
+SMK,2,Opposition,páni poslanci,0,1,0.0
+SMK,2,Opposition,návrh zákona,0,1,0.0
+SMK,2,Opposition,národná rada,0,1,0.0
+SMK,2,Opposition,výbor národnej,0,1,0.0
+SMK,2,Opposition,znení neskorších,0,1,0.0
+SMK,2,Opposition,neskorších predpisov,0,1,0.0
+SMK,2,Opposition,je to,0,1,0.0
+SMK,2,Opposition,nie je,0,1,0.0
+SMK,2,Opposition,by som,0,1,0.0
+SMK,2,Opposition,to je,0,1,0.0
+SMK,2,Opposition,na to,0,1,0.0
+SMK,2,Opposition,pán minister,0,1,0.0
+SMK,2,Opposition,to že,0,1,0.0
+SMK,2,Opposition,že sa,0,1,0.0
+SMK,2,Opposition,to čo,0,1,0.0
+SMK,2,Opposition,že to,0,1,0.0
+SMK,3,Government,hlasovať,597,1275,46.8235294117647
+SMK,3,Government,výboru,442,1275,34.666666666666664
+SMK,3,Government,republiky,496,1275,38.90196078431372
+SMK,3,Government,výbor,362,1275,28.392156862745097
+SMK,3,Government,gestorský,295,1275,23.137254901960784
+SMK,3,Government,návrh,772,1275,60.549019607843135
+SMK,3,Government,slovenskej,513,1275,40.23529411764706
+SMK,3,Government,poslankyne,245,1275,19.215686274509803
+SMK,3,Government,rady,488,1275,38.27450980392157
+SMK,3,Government,návrhu,553,1275,43.372549019607845
+SMK,3,Government,to,391,1275,30.666666666666668
+SMK,3,Government,ale,226,1275,17.725490196078432
+SMK,3,Government,by,212,1275,16.627450980392158
+SMK,3,Government,keď,116,1275,9.098039215686274
+SMK,3,Government,si,183,1275,14.352941176470589
+SMK,3,Government,tak,189,1275,14.823529411764707
+SMK,3,Government,čo,134,1275,10.509803921568627
+SMK,3,Government,ja,133,1275,10.431372549019608
+SMK,3,Government,tu,113,1275,8.862745098039216
+SMK,3,Government,je,510,1275,40.0
+SMK,3,Government,rady slovenskej,353,1275,27.686274509803923
+SMK,3,Government,slovenskej republiky,492,1275,38.588235294117645
+SMK,3,Government,gestorský výbor,294,1275,23.058823529411764
+SMK,3,Government,národnej rady,461,1275,36.15686274509804
+SMK,3,Government,páni poslanci,210,1275,16.470588235294116
+SMK,3,Government,návrh zákona,409,1275,32.07843137254902
+SMK,3,Government,národná rada,366,1275,28.705882352941178
+SMK,3,Government,výbor národnej,199,1275,15.607843137254902
+SMK,3,Government,znení neskorších,180,1275,14.117647058823529
+SMK,3,Government,neskorších predpisov,180,1275,14.117647058823529
+SMK,3,Government,je to,106,1275,8.313725490196079
+SMK,3,Government,nie je,112,1275,8.784313725490197
+SMK,3,Government,by som,114,1275,8.941176470588236
+SMK,3,Government,to je,68,1275,5.333333333333333
+SMK,3,Government,na to,99,1275,7.764705882352941
+SMK,3,Government,pán minister,129,1275,10.117647058823529
+SMK,3,Government,to že,91,1275,7.137254901960785
+SMK,3,Government,že sa,41,1275,3.215686274509804
+SMK,3,Government,to čo,30,1275,2.3529411764705883
+SMK,3,Government,že to,31,1275,2.4313725490196076
+SMK,4,Opposition,hlasovať,176,1027,17.137293086660176
+SMK,4,Opposition,výboru,193,1027,18.792599805258032
+SMK,4,Opposition,republiky,360,1027,35.05355404089581
+SMK,4,Opposition,výbor,115,1027,11.197663096397273
+SMK,4,Opposition,gestorský,66,1027,6.426484907497565
+SMK,4,Opposition,návrh,485,1027,47.224926971762414
+SMK,4,Opposition,slovenskej,395,1027,38.46153846153846
+SMK,4,Opposition,poslankyne,128,1027,12.4634858812074
+SMK,4,Opposition,rady,327,1027,31.84031158714703
+SMK,4,Opposition,návrhu,350,1027,34.079844206426486
+SMK,4,Opposition,to,768,1027,74.7809152872444
+SMK,4,Opposition,ale,630,1027,61.343719571567675
+SMK,4,Opposition,by,573,1027,55.793573515092504
+SMK,4,Opposition,keď,497,1027,48.39337877312561
+SMK,4,Opposition,si,546,1027,53.164556962025316
+SMK,4,Opposition,tak,554,1027,53.943524829600776
+SMK,4,Opposition,čo,516,1027,50.24342745861733
+SMK,4,Opposition,ja,521,1027,50.730282375852
+SMK,4,Opposition,tu,353,1027,34.37195715676728
+SMK,4,Opposition,je,762,1027,74.19668938656281
+SMK,4,Opposition,rady slovenskej,165,1027,16.066212268743914
+SMK,4,Opposition,slovenskej republiky,354,1027,34.469328140214216
+SMK,4,Opposition,gestorský výbor,66,1027,6.426484907497565
+SMK,4,Opposition,národnej rady,285,1027,27.75073028237585
+SMK,4,Opposition,páni poslanci,98,1027,9.542356377799416
+SMK,4,Opposition,návrh zákona,254,1027,24.732229795520936
+SMK,4,Opposition,národná rada,188,1027,18.30574488802337
+SMK,4,Opposition,výbor národnej,59,1027,5.744888023369036
+SMK,4,Opposition,znení neskorších,70,1027,6.815968841285297
+SMK,4,Opposition,neskorších predpisov,69,1027,6.718597857838364
+SMK,4,Opposition,je to,380,1027,37.00097370983447
+SMK,4,Opposition,nie je,369,1027,35.92989289191821
+SMK,4,Opposition,by som,349,1027,33.98247322297955
+SMK,4,Opposition,to je,237,1027,23.076923076923077
+SMK,4,Opposition,na to,304,1027,29.600778967867576
+SMK,4,Opposition,pán minister,261,1027,25.413826679649464
+SMK,4,Opposition,to že,228,1027,22.20058422590068
+SMK,4,Opposition,že sa,169,1027,16.455696202531644
+SMK,4,Opposition,to čo,184,1027,17.91626095423564
+SMK,4,Opposition,že to,145,1027,14.118792599805259
+SNS,1,Government,hlasovať,86,792,10.858585858585858
+SNS,1,Government,výboru,58,792,7.3232323232323235
+SNS,1,Government,republiky,228,792,28.78787878787879
+SNS,1,Government,výbor,45,792,5.681818181818182
+SNS,1,Government,gestorský,7,792,0.8838383838383839
+SNS,1,Government,návrh,310,792,39.14141414141414
+SNS,1,Government,slovenskej,264,792,33.333333333333336
+SNS,1,Government,poslankyne,84,792,10.606060606060606
+SNS,1,Government,rady,173,792,21.843434343434343
+SNS,1,Government,návrhu,149,792,18.81313131313131
+SNS,1,Government,to,456,792,57.57575757575758
+SNS,1,Government,ale,294,792,37.121212121212125
+SNS,1,Government,by,390,792,49.24242424242424
+SNS,1,Government,keď,208,792,26.262626262626263
+SNS,1,Government,si,338,792,42.676767676767675
+SNS,1,Government,tak,266,792,33.58585858585859
+SNS,1,Government,čo,243,792,30.681818181818183
+SNS,1,Government,ja,132,792,16.666666666666668
+SNS,1,Government,tu,228,792,28.78787878787879
+SNS,1,Government,je,486,792,61.36363636363637
+SNS,1,Government,rady slovenskej,114,792,14.393939393939394
+SNS,1,Government,slovenskej republiky,221,792,27.904040404040405
+SNS,1,Government,gestorský výbor,7,792,0.8838383838383839
+SNS,1,Government,národnej rady,154,792,19.444444444444443
+SNS,1,Government,páni poslanci,63,792,7.954545454545454
+SNS,1,Government,návrh zákona,67,792,8.45959595959596
+SNS,1,Government,národná rada,64,792,8.080808080808081
+SNS,1,Government,výbor národnej,26,792,3.282828282828283
+SNS,1,Government,znení neskorších,37,792,4.671717171717172
+SNS,1,Government,neskorších predpisov,36,792,4.545454545454546
+SNS,1,Government,je to,160,792,20.2020202020202
+SNS,1,Government,nie je,166,792,20.95959595959596
+SNS,1,Government,by som,258,792,32.57575757575758
+SNS,1,Government,to je,136,792,17.171717171717173
+SNS,1,Government,na to,123,792,15.530303030303031
+SNS,1,Government,pán minister,53,792,6.691919191919192
+SNS,1,Government,to že,100,792,12.626262626262626
+SNS,1,Government,že sa,105,792,13.257575757575758
+SNS,1,Government,to čo,81,792,10.227272727272727
+SNS,1,Government,že to,58,792,7.3232323232323235
+SNS,1,Opposition,hlasovať,1,5,20.0
+SNS,1,Opposition,výboru,0,5,0.0
+SNS,1,Opposition,republiky,1,5,20.0
+SNS,1,Opposition,výbor,0,5,0.0
+SNS,1,Opposition,gestorský,0,5,0.0
+SNS,1,Opposition,návrh,2,5,40.0
+SNS,1,Opposition,slovenskej,1,5,20.0
+SNS,1,Opposition,poslankyne,0,5,0.0
+SNS,1,Opposition,rady,1,5,20.0
+SNS,1,Opposition,návrhu,1,5,20.0
+SNS,1,Opposition,to,4,5,80.0
+SNS,1,Opposition,ale,1,5,20.0
+SNS,1,Opposition,by,2,5,40.0
+SNS,1,Opposition,keď,1,5,20.0
+SNS,1,Opposition,si,1,5,20.0
+SNS,1,Opposition,tak,0,5,0.0
+SNS,1,Opposition,čo,1,5,20.0
+SNS,1,Opposition,ja,0,5,0.0
+SNS,1,Opposition,tu,3,5,60.0
+SNS,1,Opposition,je,3,5,60.0
+SNS,1,Opposition,rady slovenskej,1,5,20.0
+SNS,1,Opposition,slovenskej republiky,1,5,20.0
+SNS,1,Opposition,gestorský výbor,0,5,0.0
+SNS,1,Opposition,národnej rady,1,5,20.0
+SNS,1,Opposition,páni poslanci,0,5,0.0
+SNS,1,Opposition,návrh zákona,0,5,0.0
+SNS,1,Opposition,národná rada,0,5,0.0
+SNS,1,Opposition,výbor národnej,0,5,0.0
+SNS,1,Opposition,znení neskorších,0,5,0.0
+SNS,1,Opposition,neskorších predpisov,0,5,0.0
+SNS,1,Opposition,je to,0,5,0.0
+SNS,1,Opposition,nie je,1,5,20.0
+SNS,1,Opposition,by som,2,5,40.0
+SNS,1,Opposition,to je,1,5,20.0
+SNS,1,Opposition,na to,0,5,0.0
+SNS,1,Opposition,pán minister,0,5,0.0
+SNS,1,Opposition,to že,0,5,0.0
+SNS,1,Opposition,že sa,0,5,0.0
+SNS,1,Opposition,to čo,1,5,20.0
+SNS,1,Opposition,že to,0,5,0.0
+SNS,2,Government,hlasovať,0,8,0.0
+SNS,2,Government,výboru,4,8,50.0
+SNS,2,Government,republiky,2,8,25.0
+SNS,2,Government,výbor,1,8,12.5
+SNS,2,Government,gestorský,0,8,0.0
+SNS,2,Government,návrh,3,8,37.5
+SNS,2,Government,slovenskej,3,8,37.5
+SNS,2,Government,poslankyne,0,8,0.0
+SNS,2,Government,rady,2,8,25.0
+SNS,2,Government,návrhu,0,8,0.0
+SNS,2,Government,to,3,8,37.5
+SNS,2,Government,ale,1,8,12.5
+SNS,2,Government,by,4,8,50.0
+SNS,2,Government,keď,0,8,0.0
+SNS,2,Government,si,2,8,25.0
+SNS,2,Government,tak,2,8,25.0
+SNS,2,Government,čo,2,8,25.0
+SNS,2,Government,ja,0,8,0.0
+SNS,2,Government,tu,1,8,12.5
+SNS,2,Government,je,4,8,50.0
+SNS,2,Government,rady slovenskej,1,8,12.5
+SNS,2,Government,slovenskej republiky,2,8,25.0
+SNS,2,Government,gestorský výbor,0,8,0.0
+SNS,2,Government,národnej rady,2,8,25.0
+SNS,2,Government,páni poslanci,0,8,0.0
+SNS,2,Government,návrh zákona,0,8,0.0
+SNS,2,Government,národná rada,0,8,0.0
+SNS,2,Government,výbor národnej,0,8,0.0
+SNS,2,Government,znení neskorších,0,8,0.0
+SNS,2,Government,neskorších predpisov,0,8,0.0
+SNS,2,Government,je to,1,8,12.5
+SNS,2,Government,nie je,1,8,12.5
+SNS,2,Government,by som,1,8,12.5
+SNS,2,Government,to je,1,8,12.5
+SNS,2,Government,na to,0,8,0.0
+SNS,2,Government,pán minister,0,8,0.0
+SNS,2,Government,to že,0,8,0.0
+SNS,2,Government,že sa,0,8,0.0
+SNS,2,Government,to čo,0,8,0.0
+SNS,2,Government,že to,2,8,25.0
+SNS,2,Opposition,hlasovať,146,1596,9.147869674185463
+SNS,2,Opposition,výboru,94,1596,5.889724310776942
+SNS,2,Opposition,republiky,521,1596,32.64411027568922
+SNS,2,Opposition,výbor,68,1596,4.260651629072682
+SNS,2,Opposition,gestorský,18,1596,1.1278195488721805
+SNS,2,Opposition,návrh,529,1596,33.145363408521305
+SNS,2,Opposition,slovenskej,612,1596,38.34586466165413
+SNS,2,Opposition,poslankyne,120,1596,7.518796992481203
+SNS,2,Opposition,rady,322,1596,20.17543859649123
+SNS,2,Opposition,návrhu,272,1596,17.04260651629073
+SNS,2,Opposition,to,1269,1596,79.51127819548873
+SNS,2,Opposition,ale,909,1596,56.954887218045116
+SNS,2,Opposition,by,1067,1596,66.8546365914787
+SNS,2,Opposition,keď,749,1596,46.92982456140351
+SNS,2,Opposition,si,956,1596,59.899749373433586
+SNS,2,Opposition,tak,885,1596,55.45112781954887
+SNS,2,Opposition,čo,806,1596,50.50125313283208
+SNS,2,Opposition,ja,689,1596,43.17042606516291
+SNS,2,Opposition,tu,698,1596,43.734335839599
+SNS,2,Opposition,je,1305,1596,81.76691729323308
+SNS,2,Opposition,rady slovenskej,149,1596,9.335839598997493
+SNS,2,Opposition,slovenskej republiky,497,1596,31.140350877192983
+SNS,2,Opposition,gestorský výbor,18,1596,1.1278195488721805
+SNS,2,Opposition,národnej rady,286,1596,17.919799498746865
+SNS,2,Opposition,páni poslanci,113,1596,7.080200501253133
+SNS,2,Opposition,návrh zákona,118,1596,7.393483709273183
+SNS,2,Opposition,národná rada,130,1596,8.145363408521304
+SNS,2,Opposition,výbor národnej,21,1596,1.3157894736842106
+SNS,2,Opposition,znení neskorších,31,1596,1.9423558897243107
+SNS,2,Opposition,neskorších predpisov,29,1596,1.8170426065162908
+SNS,2,Opposition,je to,571,1596,35.77694235588972
+SNS,2,Opposition,nie je,532,1596,33.333333333333336
+SNS,2,Opposition,by som,631,1596,39.53634085213032
+SNS,2,Opposition,to je,399,1596,25.0
+SNS,2,Opposition,na to,407,1596,25.50125313283208
+SNS,2,Opposition,pán minister,267,1596,16.729323308270676
+SNS,2,Opposition,to že,345,1596,21.616541353383457
+SNS,2,Opposition,že sa,338,1596,21.17794486215539
+SNS,2,Opposition,to čo,289,1596,18.107769423558896
+SNS,2,Opposition,že to,202,1596,12.656641604010025
+SNS,4,Government,hlasovať,311,1162,26.76419965576592
+SNS,4,Government,výboru,278,1162,23.924268502581757
+SNS,4,Government,republiky,465,1162,40.017211703958694
+SNS,4,Government,výbor,172,1162,14.802065404475043
+SNS,4,Government,gestorský,143,1162,12.306368330464716
+SNS,4,Government,návrh,517,1162,44.49225473321859
+SNS,4,Government,slovenskej,508,1162,43.71772805507745
+SNS,4,Government,poslankyne,199,1162,17.125645438898452
+SNS,4,Government,rady,354,1162,30.464716006884682
+SNS,4,Government,návrhu,361,1162,31.0671256454389
+SNS,4,Government,to,637,1162,54.81927710843374
+SNS,4,Government,ale,482,1162,41.480206540447504
+SNS,4,Government,by,411,1162,35.37005163511188
+SNS,4,Government,keď,321,1162,27.624784853700515
+SNS,4,Government,si,498,1162,42.857142857142854
+SNS,4,Government,tak,450,1162,38.7263339070568
+SNS,4,Government,čo,391,1162,33.648881239242684
+SNS,4,Government,ja,413,1162,35.54216867469879
+SNS,4,Government,tu,293,1162,25.21514629948365
+SNS,4,Government,je,692,1162,59.55249569707401
+SNS,4,Government,rady slovenskej,253,1162,21.772805507745268
+SNS,4,Government,slovenskej republiky,445,1162,38.2960413080895
+SNS,4,Government,gestorský výbor,142,1162,12.220309810671257
+SNS,4,Government,národnej rady,333,1162,28.65748709122203
+SNS,4,Government,páni poslanci,163,1162,14.027538726333907
+SNS,4,Government,návrh zákona,295,1162,25.387263339070568
+SNS,4,Government,národná rada,214,1162,18.416523235800344
+SNS,4,Government,výbor národnej,134,1162,11.53184165232358
+SNS,4,Government,znení neskorších,150,1162,12.908777969018933
+SNS,4,Government,neskorších predpisov,149,1162,12.822719449225474
+SNS,4,Government,je to,269,1162,23.14974182444062
+SNS,4,Government,nie je,265,1162,22.80550774526678
+SNS,4,Government,by som,197,1162,16.953528399311534
+SNS,4,Government,to je,196,1162,16.867469879518072
+SNS,4,Government,na to,201,1162,17.29776247848537
+SNS,4,Government,pán minister,99,1162,8.519793459552496
+SNS,4,Government,to že,144,1162,12.392426850258175
+SNS,4,Government,že sa,118,1162,10.154905335628227
+SNS,4,Government,to čo,130,1162,11.187607573149743
+SNS,4,Government,že to,94,1162,8.089500860585199
+SNS,5,Opposition,hlasovať,9,235,3.8297872340425534
+SNS,5,Opposition,výboru,13,235,5.531914893617022
+SNS,5,Opposition,republiky,63,235,26.80851063829787
+SNS,5,Opposition,výbor,5,235,2.127659574468085
+SNS,5,Opposition,gestorský,0,235,0.0
+SNS,5,Opposition,návrh,53,235,22.5531914893617
+SNS,5,Opposition,slovenskej,80,235,34.04255319148936
+SNS,5,Opposition,poslankyne,7,235,2.978723404255319
+SNS,5,Opposition,rady,37,235,15.74468085106383
+SNS,5,Opposition,návrhu,24,235,10.212765957446809
+SNS,5,Opposition,to,208,235,88.51063829787235
+SNS,5,Opposition,ale,172,235,73.19148936170212
+SNS,5,Opposition,by,160,235,68.08510638297872
+SNS,5,Opposition,keď,137,235,58.297872340425535
+SNS,5,Opposition,si,174,235,74.04255319148936
+SNS,5,Opposition,tak,173,235,73.61702127659575
+SNS,5,Opposition,čo,149,235,63.40425531914894
+SNS,5,Opposition,ja,157,235,66.80851063829788
+SNS,5,Opposition,tu,130,235,55.319148936170215
+SNS,5,Opposition,je,206,235,87.65957446808511
+SNS,5,Opposition,rady slovenskej,16,235,6.808510638297872
+SNS,5,Opposition,slovenskej republiky,56,235,23.829787234042552
+SNS,5,Opposition,gestorský výbor,0,235,0.0
+SNS,5,Opposition,národnej rady,31,235,13.191489361702128
+SNS,5,Opposition,páni poslanci,14,235,5.957446808510638
+SNS,5,Opposition,návrh zákona,19,235,8.085106382978724
+SNS,5,Opposition,národná rada,13,235,5.531914893617022
+SNS,5,Opposition,výbor národnej,0,235,0.0
+SNS,5,Opposition,znení neskorších,0,235,0.0
+SNS,5,Opposition,neskorších predpisov,0,235,0.0
+SNS,5,Opposition,je to,89,235,37.87234042553192
+SNS,5,Opposition,nie je,85,235,36.170212765957444
+SNS,5,Opposition,by som,75,235,31.914893617021278
+SNS,5,Opposition,to je,82,235,34.8936170212766
+SNS,5,Opposition,na to,76,235,32.340425531914896
+SNS,5,Opposition,pán minister,42,235,17.872340425531913
+SNS,5,Opposition,to že,63,235,26.80851063829787
+SNS,5,Opposition,že sa,57,235,24.25531914893617
+SNS,5,Opposition,to čo,63,235,26.80851063829787
+SNS,5,Opposition,že to,48,235,20.425531914893618
+SNS,7,Government,hlasovať,75,944,7.944915254237288
+SNS,7,Government,výboru,200,944,21.1864406779661
+SNS,7,Government,republiky,305,944,32.309322033898304
+SNS,7,Government,výbor,191,944,20.233050847457626
+SNS,7,Government,gestorský,138,944,14.61864406779661
+SNS,7,Government,návrh,396,944,41.94915254237288
+SNS,7,Government,slovenskej,373,944,39.51271186440678
+SNS,7,Government,poslankyne,144,944,15.254237288135593
+SNS,7,Government,rady,335,944,35.48728813559322
+SNS,7,Government,návrhu,326,944,34.53389830508475
+SNS,7,Government,to,691,944,73.19915254237289
+SNS,7,Government,ale,530,944,56.144067796610166
+SNS,7,Government,by,498,944,52.75423728813559
+SNS,7,Government,keď,359,944,38.029661016949156
+SNS,7,Government,si,517,944,54.766949152542374
+SNS,7,Government,tak,507,944,53.70762711864407
+SNS,7,Government,čo,432,944,45.76271186440678
+SNS,7,Government,ja,458,944,48.516949152542374
+SNS,7,Government,tu,354,944,37.5
+SNS,7,Government,je,737,944,78.07203389830508
+SNS,7,Government,rady slovenskej,196,944,20.76271186440678
+SNS,7,Government,slovenskej republiky,300,944,31.779661016949152
+SNS,7,Government,gestorský výbor,138,944,14.61864406779661
+SNS,7,Government,národnej rady,310,944,32.83898305084746
+SNS,7,Government,páni poslanci,135,944,14.30084745762712
+SNS,7,Government,návrh zákona,200,944,21.1864406779661
+SNS,7,Government,národná rada,138,944,14.61864406779661
+SNS,7,Government,výbor národnej,97,944,10.275423728813559
+SNS,7,Government,znení neskorších,129,944,13.665254237288135
+SNS,7,Government,neskorších predpisov,128,944,13.559322033898304
+SNS,7,Government,je to,312,944,33.05084745762712
+SNS,7,Government,nie je,260,944,27.54237288135593
+SNS,7,Government,by som,263,944,27.860169491525422
+SNS,7,Government,to je,271,944,28.70762711864407
+SNS,7,Government,na to,221,944,23.411016949152543
+SNS,7,Government,pán minister,69,944,7.309322033898305
+SNS,7,Government,to že,185,944,19.597457627118644
+SNS,7,Government,že sa,118,944,12.5
+SNS,7,Government,to čo,149,944,15.783898305084746
+SNS,7,Government,že to,120,944,12.711864406779661
+SOP,1,Opposition,hlasovať,0,3,0.0
+SOP,1,Opposition,výboru,1,3,33.333333333333336
+SOP,1,Opposition,republiky,3,3,100.0
+SOP,1,Opposition,výbor,0,3,0.0
+SOP,1,Opposition,gestorský,0,3,0.0
+SOP,1,Opposition,návrh,2,3,66.66666666666667
+SOP,1,Opposition,slovenskej,3,3,100.0
+SOP,1,Opposition,poslankyne,3,3,100.0
+SOP,1,Opposition,rady,3,3,100.0
+SOP,1,Opposition,návrhu,0,3,0.0
+SOP,1,Opposition,to,2,3,66.66666666666667
+SOP,1,Opposition,ale,2,3,66.66666666666667
+SOP,1,Opposition,by,2,3,66.66666666666667
+SOP,1,Opposition,keď,2,3,66.66666666666667
+SOP,1,Opposition,si,2,3,66.66666666666667
+SOP,1,Opposition,tak,2,3,66.66666666666667
+SOP,1,Opposition,čo,2,3,66.66666666666667
+SOP,1,Opposition,ja,1,3,33.333333333333336
+SOP,1,Opposition,tu,2,3,66.66666666666667
+SOP,1,Opposition,je,3,3,100.0
+SOP,1,Opposition,rady slovenskej,3,3,100.0
+SOP,1,Opposition,slovenskej republiky,3,3,100.0
+SOP,1,Opposition,gestorský výbor,0,3,0.0
+SOP,1,Opposition,národnej rady,3,3,100.0
+SOP,1,Opposition,páni poslanci,3,3,100.0
+SOP,1,Opposition,návrh zákona,0,3,0.0
+SOP,1,Opposition,národná rada,2,3,66.66666666666667
+SOP,1,Opposition,výbor národnej,0,3,0.0
+SOP,1,Opposition,znení neskorších,0,3,0.0
+SOP,1,Opposition,neskorších predpisov,0,3,0.0
+SOP,1,Opposition,je to,2,3,66.66666666666667
+SOP,1,Opposition,nie je,2,3,66.66666666666667
+SOP,1,Opposition,by som,2,3,66.66666666666667
+SOP,1,Opposition,to je,2,3,66.66666666666667
+SOP,1,Opposition,na to,1,3,33.333333333333336
+SOP,1,Opposition,pán minister,0,3,0.0
+SOP,1,Opposition,to že,1,3,33.333333333333336
+SOP,1,Opposition,že sa,1,3,33.333333333333336
+SOP,1,Opposition,to čo,1,3,33.333333333333336
+SOP,1,Opposition,že to,1,3,33.333333333333336
+SOP,2,Government,hlasovať,297,1110,26.756756756756758
+SOP,2,Government,výboru,275,1110,24.774774774774773
+SOP,2,Government,republiky,386,1110,34.77477477477478
+SOP,2,Government,výbor,232,1110,20.9009009009009
+SOP,2,Government,gestorský,175,1110,15.765765765765765
+SOP,2,Government,návrh,586,1110,52.792792792792795
+SOP,2,Government,slovenskej,413,1110,37.207207207207205
+SOP,2,Government,poslankyne,250,1110,22.52252252252252
+SOP,2,Government,rady,351,1110,31.62162162162162
+SOP,2,Government,návrhu,427,1110,38.468468468468465
+SOP,2,Government,to,551,1110,49.63963963963964
+SOP,2,Government,ale,382,1110,34.414414414414416
+SOP,2,Government,by,410,1110,36.93693693693694
+SOP,2,Government,keď,246,1110,22.16216216216216
+SOP,2,Government,si,385,1110,34.68468468468468
+SOP,2,Government,tak,340,1110,30.63063063063063
+SOP,2,Government,čo,282,1110,25.405405405405407
+SOP,2,Government,ja,252,1110,22.7027027027027
+SOP,2,Government,tu,247,1110,22.25225225225225
+SOP,2,Government,je,571,1110,51.44144144144144
+SOP,2,Government,rady slovenskej,223,1110,20.09009009009009
+SOP,2,Government,slovenskej republiky,383,1110,34.5045045045045
+SOP,2,Government,gestorský výbor,168,1110,15.135135135135135
+SOP,2,Government,národnej rady,316,1110,28.46846846846847
+SOP,2,Government,páni poslanci,160,1110,14.414414414414415
+SOP,2,Government,návrh zákona,180,1110,16.216216216216218
+SOP,2,Government,národná rada,200,1110,18.01801801801802
+SOP,2,Government,výbor národnej,90,1110,8.108108108108109
+SOP,2,Government,znení neskorších,87,1110,7.837837837837838
+SOP,2,Government,neskorších predpisov,87,1110,7.837837837837838
+SOP,2,Government,je to,219,1110,19.72972972972973
+SOP,2,Government,nie je,219,1110,19.72972972972973
+SOP,2,Government,by som,280,1110,25.225225225225227
+SOP,2,Government,to je,153,1110,13.783783783783784
+SOP,2,Government,na to,190,1110,17.117117117117118
+SOP,2,Government,pán minister,118,1110,10.63063063063063
+SOP,2,Government,to že,148,1110,13.333333333333334
+SOP,2,Government,že sa,100,1110,9.00900900900901
+SOP,2,Government,to čo,95,1110,8.558558558558559
+SOP,2,Government,že to,85,1110,7.657657657657658
+SOP,2,Opposition,hlasovať,0,3,0.0
+SOP,2,Opposition,výboru,2,3,66.66666666666667
+SOP,2,Opposition,republiky,2,3,66.66666666666667
+SOP,2,Opposition,výbor,0,3,0.0
+SOP,2,Opposition,gestorský,0,3,0.0
+SOP,2,Opposition,návrh,0,3,0.0
+SOP,2,Opposition,slovenskej,3,3,100.0
+SOP,2,Opposition,poslankyne,3,3,100.0
+SOP,2,Opposition,rady,3,3,100.0
+SOP,2,Opposition,návrhu,2,3,66.66666666666667
+SOP,2,Opposition,to,2,3,66.66666666666667
+SOP,2,Opposition,ale,0,3,0.0
+SOP,2,Opposition,by,0,3,0.0
+SOP,2,Opposition,keď,0,3,0.0
+SOP,2,Opposition,si,1,3,33.333333333333336
+SOP,2,Opposition,tak,0,3,0.0
+SOP,2,Opposition,čo,0,3,0.0
+SOP,2,Opposition,ja,0,3,0.0
+SOP,2,Opposition,tu,0,3,0.0
+SOP,2,Opposition,je,1,3,33.333333333333336
+SOP,2,Opposition,rady slovenskej,2,3,66.66666666666667
+SOP,2,Opposition,slovenskej republiky,2,3,66.66666666666667
+SOP,2,Opposition,gestorský výbor,0,3,0.0
+SOP,2,Opposition,národnej rady,3,3,100.0
+SOP,2,Opposition,páni poslanci,0,3,0.0
+SOP,2,Opposition,návrh zákona,0,3,0.0
+SOP,2,Opposition,národná rada,0,3,0.0
+SOP,2,Opposition,výbor národnej,0,3,0.0
+SOP,2,Opposition,znení neskorších,0,3,0.0
+SOP,2,Opposition,neskorších predpisov,0,3,0.0
+SOP,2,Opposition,je to,0,3,0.0
+SOP,2,Opposition,nie je,0,3,0.0
+SOP,2,Opposition,by som,0,3,0.0
+SOP,2,Opposition,to je,0,3,0.0
+SOP,2,Opposition,na to,0,3,0.0
+SOP,2,Opposition,pán minister,0,3,0.0
+SOP,2,Opposition,to že,0,3,0.0
+SOP,2,Opposition,že sa,0,3,0.0
+SOP,2,Opposition,to čo,0,3,0.0
+SOP,2,Opposition,že to,0,3,0.0
+SOP,3,Opposition,hlasovať,0,1,0.0
+SOP,3,Opposition,výboru,0,1,0.0
+SOP,3,Opposition,republiky,1,1,100.0
+SOP,3,Opposition,výbor,0,1,0.0
+SOP,3,Opposition,gestorský,0,1,0.0
+SOP,3,Opposition,návrh,0,1,0.0
+SOP,3,Opposition,slovenskej,1,1,100.0
+SOP,3,Opposition,poslankyne,1,1,100.0
+SOP,3,Opposition,rady,1,1,100.0
+SOP,3,Opposition,návrhu,1,1,100.0
+SOP,3,Opposition,to,1,1,100.0
+SOP,3,Opposition,ale,1,1,100.0
+SOP,3,Opposition,by,1,1,100.0
+SOP,3,Opposition,keď,1,1,100.0
+SOP,3,Opposition,si,1,1,100.0
+SOP,3,Opposition,tak,1,1,100.0
+SOP,3,Opposition,čo,1,1,100.0
+SOP,3,Opposition,ja,1,1,100.0
+SOP,3,Opposition,tu,1,1,100.0
+SOP,3,Opposition,je,1,1,100.0
+SOP,3,Opposition,rady slovenskej,0,1,0.0
+SOP,3,Opposition,slovenskej republiky,1,1,100.0
+SOP,3,Opposition,gestorský výbor,0,1,0.0
+SOP,3,Opposition,národnej rady,1,1,100.0
+SOP,3,Opposition,páni poslanci,0,1,0.0
+SOP,3,Opposition,návrh zákona,0,1,0.0
+SOP,3,Opposition,národná rada,1,1,100.0
+SOP,3,Opposition,výbor národnej,0,1,0.0
+SOP,3,Opposition,znení neskorších,0,1,0.0
+SOP,3,Opposition,neskorších predpisov,0,1,0.0
+SOP,3,Opposition,je to,1,1,100.0
+SOP,3,Opposition,nie je,1,1,100.0
+SOP,3,Opposition,by som,1,1,100.0
+SOP,3,Opposition,to je,1,1,100.0
+SOP,3,Opposition,na to,0,1,0.0
+SOP,3,Opposition,pán minister,0,1,0.0
+SOP,3,Opposition,to že,0,1,0.0
+SOP,3,Opposition,že sa,1,1,100.0
+SOP,3,Opposition,to čo,1,1,100.0
+SOP,3,Opposition,že to,0,1,0.0
+ZRS,1,Government,hlasovať,100,607,16.474464579901152
+ZRS,1,Government,výboru,110,607,18.12191103789127
+ZRS,1,Government,republiky,177,607,29.159802306425043
+ZRS,1,Government,výbor,86,607,14.168039538714991
+ZRS,1,Government,gestorský,31,607,5.107084019769357
+ZRS,1,Government,návrh,246,607,40.527182866556835
+ZRS,1,Government,slovenskej,182,607,29.9835255354201
+ZRS,1,Government,poslankyne,69,607,11.367380560131796
+ZRS,1,Government,rady,166,607,27.347611202635914
+ZRS,1,Government,návrhu,159,607,26.194398682042834
+ZRS,1,Government,to,311,607,51.23558484349259
+ZRS,1,Government,ale,148,607,24.382207578253706
+ZRS,1,Government,by,200,607,32.948929159802304
+ZRS,1,Government,keď,133,607,21.911037891268535
+ZRS,1,Government,si,200,607,32.948929159802304
+ZRS,1,Government,tak,138,607,22.73476112026359
+ZRS,1,Government,čo,129,607,21.25205930807249
+ZRS,1,Government,ja,85,607,14.00329489291598
+ZRS,1,Government,tu,140,607,23.064250411861615
+ZRS,1,Government,je,287,607,47.28171334431631
+ZRS,1,Government,rady slovenskej,143,607,23.55848434925865
+ZRS,1,Government,slovenskej republiky,170,607,28.00658978583196
+ZRS,1,Government,gestorský výbor,31,607,5.107084019769357
+ZRS,1,Government,národnej rady,161,607,26.523887973640857
+ZRS,1,Government,páni poslanci,42,607,6.919275123558484
+ZRS,1,Government,návrh zákona,57,607,9.390444810543658
+ZRS,1,Government,národná rada,101,607,16.639209225700164
+ZRS,1,Government,výbor národnej,58,607,9.555189456342669
+ZRS,1,Government,znení neskorších,54,607,8.896210873146623
+ZRS,1,Government,neskorších predpisov,54,607,8.896210873146623
+ZRS,1,Government,je to,99,607,16.30971993410214
+ZRS,1,Government,nie je,67,607,11.037891268533773
+ZRS,1,Government,by som,126,607,20.75782537067545
+ZRS,1,Government,to je,66,607,10.873146622734762
+ZRS,1,Government,na to,77,607,12.685337726523889
+ZRS,1,Government,pán minister,33,607,5.436573311367381
+ZRS,1,Government,to že,48,607,7.907742998352553
+ZRS,1,Government,že sa,51,607,8.401976935749587
+ZRS,1,Government,to čo,34,607,5.601317957166392
+ZRS,1,Government,že to,29,607,4.7775947281713345
+ZRS,1,Opposition,hlasovať,0,1,0.0
+ZRS,1,Opposition,výboru,0,1,0.0
+ZRS,1,Opposition,republiky,0,1,0.0
+ZRS,1,Opposition,výbor,0,1,0.0
+ZRS,1,Opposition,gestorský,0,1,0.0
+ZRS,1,Opposition,návrh,0,1,0.0
+ZRS,1,Opposition,slovenskej,0,1,0.0
+ZRS,1,Opposition,poslankyne,0,1,0.0
+ZRS,1,Opposition,rady,0,1,0.0
+ZRS,1,Opposition,návrhu,0,1,0.0
+ZRS,1,Opposition,to,0,1,0.0
+ZRS,1,Opposition,ale,0,1,0.0
+ZRS,1,Opposition,by,0,1,0.0
+ZRS,1,Opposition,keď,0,1,0.0
+ZRS,1,Opposition,si,0,1,0.0
+ZRS,1,Opposition,tak,0,1,0.0
+ZRS,1,Opposition,čo,0,1,0.0
+ZRS,1,Opposition,ja,0,1,0.0
+ZRS,1,Opposition,tu,0,1,0.0
+ZRS,1,Opposition,je,0,1,0.0
+ZRS,1,Opposition,rady slovenskej,0,1,0.0
+ZRS,1,Opposition,slovenskej republiky,0,1,0.0
+ZRS,1,Opposition,gestorský výbor,0,1,0.0
+ZRS,1,Opposition,národnej rady,0,1,0.0
+ZRS,1,Opposition,páni poslanci,0,1,0.0
+ZRS,1,Opposition,návrh zákona,0,1,0.0
+ZRS,1,Opposition,národná rada,0,1,0.0
+ZRS,1,Opposition,výbor národnej,0,1,0.0
+ZRS,1,Opposition,znení neskorších,0,1,0.0
+ZRS,1,Opposition,neskorších predpisov,0,1,0.0
+ZRS,1,Opposition,je to,0,1,0.0
+ZRS,1,Opposition,nie je,0,1,0.0
+ZRS,1,Opposition,by som,0,1,0.0
+ZRS,1,Opposition,to je,0,1,0.0
+ZRS,1,Opposition,na to,0,1,0.0
+ZRS,1,Opposition,pán minister,0,1,0.0
+ZRS,1,Opposition,to že,0,1,0.0
+ZRS,1,Opposition,že sa,0,1,0.0
+ZRS,1,Opposition,to čo,0,1,0.0
+ZRS,1,Opposition,že to,0,1,0.0

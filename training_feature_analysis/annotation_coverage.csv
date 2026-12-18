@@ -1,0 +1,8 @@
+partition,speeches,cached_speeches,distinct_texts,cached_distinct_texts,missing_distinct_texts
+train,64859,64859,64382,64382,0
+validation,21620,21620,21456,21456,0
+test,21621,21621,21459,21459,0
+historical,108100,108100,107297,107297,0
+term8_full,30710,30710,30694,30694,0
+term8_restricted,10478,10478,10468,10468,0
+term8_unseen,20232,20232,20228,20228,0
