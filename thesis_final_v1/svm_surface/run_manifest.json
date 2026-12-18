@@ -1,0 +1,144 @@
+{
+  "model": "TF-IDF + SVM (surface)",
+  "dataset": {
+    "original_signature": "060e1204fa3de014f9929381c47c075edd3e293036a8a1de2b9915db55806df7",
+    "split_config": {
+      "seed": 42,
+      "party_eligibility": {
+        "rule": "minimum_share_each_role",
+        "minimum_role_share_percent": 5,
+        "minimum_words": 15,
+        "basis": "label-assignable historical speeches meeting the word minimum, before partitioning",
+        "historical_terms": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "eligible_parties": [
+        "HZDS",
+        "KDH",
+        "MOST-HÍD",
+        "SAS",
+        "SDKÚ-DS",
+        "SMER-SD",
+        "SMK",
+        "SNS"
+      ],
+      "historical_speeches": 108100,
+      "historical_role_counts": {
+        "Government": 50709,
+        "Opposition": 57391
+      },
+      "eligibility_revision_after_original_experiments": true,
+      "pandas_version": "2.3.3",
+      "scikit_learn_version": "1.9.1",
+      "method": "StratifiedGroupKFold, exact text hash groups",
+      "internal_proportions": "approximately 60/20/20",
+      "signature": "060e1204fa3de014f9929381c47c075edd3e293036a8a1de2b9915db55806df7",
+      "term8_date_cutoff": null,
+      "corpus_last_date": "2023-09-20",
+      "role_definition": "party cabinet membership; nonpartisan cabinet has no government parties"
+    },
+    "cohort_signatures": {
+      "full": "a6d3a229b3df29e074bb616bf3023782f5f92397496bbc513ef290a93a56a8f9",
+      "restricted": "777bbb74ed60ba7994d0f551d277b51f7b1606989522c9da005e35e76e4b29a4",
+      "seen": "777bbb74ed60ba7994d0f551d277b51f7b1606989522c9da005e35e76e4b29a4",
+      "unseen": "3bcda0595d792d0297ff72c41173281b8f0d3ce8f58d87ad5b97d91dfe22c389"
+    },
+    "partition_counts": {
+      "train": 64859,
+      "validation": 21620,
+      "test": 21621,
+      "historical": 108100,
+      "term8_full": 30710,
+      "term8_restricted": 10478,
+      "term8_unseen": 20232
+    },
+    "seed": 42,
+    "labels": [
+      "Government",
+      "Opposition"
+    ]
+  },
+  "settings": {
+    "representation": "text",
+    "tfidf": {
+      "analyzer": "word",
+      "binary": false,
+      "decode_error": "strict",
+      "dtype": "<class 'numpy.float32'>",
+      "encoding": "utf-8",
+      "input": "content",
+      "lowercase": true,
+      "max_df": 1.0,
+      "max_features": 200000,
+      "min_df": 5,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "norm": "l2",
+      "preprocessor": null,
+      "smooth_idf": true,
+      "stop_words": null,
+      "strip_accents": null,
+      "sublinear_tf": true,
+      "token_pattern": "(?u)\\b\\w\\w+\\b",
+      "tokenizer": null,
+      "use_idf": true,
+      "vocabulary": null
+    },
+    "C": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "class_weight": [
+      null,
+      "balanced"
+    ],
+    "svm": {
+      "dual": "auto",
+      "max_iter": 10000,
+      "random_state": 42
+    },
+    "selection": "max validation macro_f1; first configuration wins ties",
+    "annotation": null
+  },
+  "software": {
+    "python": "3.11.14",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "stanza": "1.15.0",
+    "torch": "2.9.1+cu126",
+    "transformers": "4.57.6",
+    "datasets": "3.6.0",
+    "accelerate": "1.16.0",
+    "tokenizers": "0.22.2"
+  },
+  "status": "complete",
+  "code_sha256": {
+    "modelling_utils.py": "c6cdb2237d8e52744072dc79aa0f77999195eee8a600208fe2c1b58a33d4928e",
+    "transformer_utils.py": "91195a884e98553fd0530c26492e54d82abec5e9baf8863e9faffe001ad685e9",
+    "chronological_utils.py": "082a64137475ca0d82791448ce160641a4547cdc86f036a252e65fdf7bdc0ba4",
+    "shared.py": "f747120cdb7cee98ca761d3e3b924bf12cf1b0226c6a46bd350048bf6f67f951",
+    "annotation_utils.py": "9a4913acf38cc71eee29ee3e9c69b1632d1bf9e6c768c5b51c125e3541ec0bb4"
+  },
+  "started_utc": "2026-12-16T12:08:17.110010+00:00",
+  "term8_extension": "Additional evaluation after original restricted results",
+  "finished_utc": "2026-12-16T12:16:25.731630+00:00",
+  "details": {
+    "selected_C": 1.0,
+    "selected_class_weight": null,
+    "validation_macro_f1": 0.7996173428596476,
+    "train_vocabulary": 200000,
+    "historical_vocabulary": 200000
+  }
+}

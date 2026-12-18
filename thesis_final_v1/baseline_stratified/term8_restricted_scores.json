@@ -1,0 +1,16 @@
+{
+  "model": "Stratified random",
+  "evaluation": "term8_restricted",
+  "fit_scope": "terms1_7",
+  "n": 10478,
+  "government_support": 3516,
+  "opposition_support": 6962,
+  "accuracy": 0.5230960106890628,
+  "balanced_accuracy": 0.5128751921286333,
+  "macro_precision": 0.5115401482836774,
+  "macro_recall": 0.5128751921286333,
+  "macro_f1": 0.5032763361471184,
+  "weighted_precision": 0.5653529886201073,
+  "weighted_recall": 0.5230960106890628,
+  "weighted_f1": 0.5359082513270229
+}

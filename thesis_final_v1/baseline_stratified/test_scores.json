@@ -1,0 +1,16 @@
+{
+  "model": "Stratified random",
+  "evaluation": "test",
+  "fit_scope": "train",
+  "n": 21621,
+  "government_support": 10142,
+  "opposition_support": 11479,
+  "accuracy": 0.49502798205448406,
+  "balanced_accuracy": 0.49307235977235464,
+  "macro_precision": 0.4930718802432328,
+  "macro_recall": 0.49307235977235464,
+  "macro_f1": 0.49307208189719764,
+  "weighted_precision": 0.49501058159359823,
+  "weighted_recall": 0.49502798205448406,
+  "weighted_f1": 0.4950192438557174
+}

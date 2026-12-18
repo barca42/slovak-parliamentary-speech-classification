@@ -1,0 +1,16 @@
+{
+  "model": "TF-IDF + SVM (surface)",
+  "evaluation": "term8_restricted",
+  "fit_scope": "terms1_7",
+  "n": 10478,
+  "government_support": 3516,
+  "opposition_support": 6962,
+  "accuracy": 0.5544951326589044,
+  "balanced_accuracy": 0.5394597815085239,
+  "macro_precision": 0.5356834648890003,
+  "macro_recall": 0.5394597815085239,
+  "macro_f1": 0.5311517083988995,
+  "weighted_precision": 0.5883867227224063,
+  "weighted_recall": 0.5544951326589044,
+  "weighted_f1": 0.565557799074681
+}
