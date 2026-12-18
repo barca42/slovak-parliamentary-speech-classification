@@ -1,7 +1,0 @@
-cohort,baseline,speeches,unseen_party_speeches,accuracy,balanced_accuracy,macro_f1,fallback
-Full,Party-majority (metadata only),30710,20232,0.29039400846629765,0.3056426207529801,0.2252347911441306,Opposition
-Full,Historical majority,30710,20232,0.4750244220123738,0.5,0.32204512340500685,Opposition
-Restricted (seen),Party-majority (metadata only),10478,0,0.12330597442259973,0.09321175998815609,0.11002465795588286,Opposition
-Restricted (seen),Historical majority,10478,0,0.6644397785836992,0.5,0.399197247706422,Opposition
-Unseen,Party-majority (metadata only),20232,20232,0.3769276393831554,0.5,0.27374542321774714,Opposition
-Unseen,Historical majority,20232,20232,0.3769276393831554,0.5,0.27374542321774714,Opposition

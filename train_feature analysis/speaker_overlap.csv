@@ -1,4 +1,0 @@
-evaluation,reference_partitions,evaluation_speeches,known_id_speeches,unique_ids,seen_ids,seen_ids_pct,seen_id_speeches,seen_id_speeches_pct_of_known
-Validation,train,21620,21620,444,440,99.09909909909909,21616,99.98149861239592
-Internal test,train,21621,21621,441,438,99.31972789115646,21617,99.98149946810972
-Chronological test (restricted),train+validation+test,10478,10478,58,40,68.96551724137932,8440,80.54972322962396

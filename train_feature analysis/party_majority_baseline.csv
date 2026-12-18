@@ -1,4 +1,0 @@
-evaluation,fit_partitions,speeches,unseen_party_speeches,accuracy,balanced_accuracy,macro_f1,fallback
-Validation,train,21620,0,0.7243293246993524,0.7218552487763151,0.7223400071755566,Opposition
-Internal test,train,21621,0,0.7339161000878776,0.7312610662884453,0.7318320840541495,Opposition
-Chronological test (restricted),train+validation+test,10478,0,0.12330597442259973,0.09321175998815609,0.11002465795588286,Opposition
