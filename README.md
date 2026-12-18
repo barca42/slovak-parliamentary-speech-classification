@@ -40,3 +40,74 @@ The two requirements files describe the Python packages used in the project.
 
 ## Dataset
 Download the full dataset for the repo here: https://zenodo.org/records/10884138 
+
+## Installation
+
+The project is implemented in Python using Jupyter notebooks.
+Python 3.11 is recommended.
+
+### Python environment
+
+Create a separate Python environment to keep the libraries required
+for this project independent of other projects.
+
+```bash
+python -m venv .venv
+```
+
+Activate the environment on Windows (PowerShell):
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+On Linux or macOS:
+
+```bash
+source .venv/bin/activate
+```
+
+### Required libraries
+
+Install the libraries used for dataset preparation, exploratory
+data analysis, linguistic analysis and SVM classification:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+The transformer token-length analysis and the SlovakBERT and XLM-R
+experiments require additional libraries:
+
+```bash
+python -m pip install -r requirements-transformers.txt
+```
+
+### Language resources and GPU support
+
+Stanza downloads the Slovak language resources required for
+tokenisation, part-of-speech tagging and lemmatisation when
+they are first needed.
+
+The pretrained SlovakBERT and XLM-R models are downloaded from
+Hugging Face. An internet connection is required for these
+initial downloads.
+
+Transformer training requires an NVIDIA GPU with CUDA support
+and a compatible PyTorch installation. See the
+[PyTorch installation instructions](https://pytorch.org/get-started/locally/)
+for the appropriate installation for your system.
+
+### Jupyter notebooks
+
+Start JupyterLab from the main repository folder:
+
+```bash
+jupyter lab
+```
+
+The notebooks should use the Python environment created above.
+
+Exact transformer results may vary depending on the software
+versions and hardware used, even when the same random seed
+and training settings are applied.
